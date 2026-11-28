@@ -7,40 +7,76 @@ vector: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
 moc: "[[MOC_Tecnologia]]"
 tags: [energía, agua, grid-stress, ia, cpd, infraestructura]
 tipo: evento
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 aliases: [Evento_E1_2026_07_08_Grid_Stress_IA]
 estado: E0
 calibracion: aplicada
 presion_numerica: 4
-peso_estructural: 4.70
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
-factor_tendencia: 1.2
-tendencia_calibrada: "↑"
+peso_estructural: 4.80
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+factor_tendencia: 1
+tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E0/P4/peso4.70/↑/V02"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
-carga_primaria: 22.560
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; ajuste."
+carga_primaria: 19.20
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# Grid IA
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V02 · P4 · peso 4,80 · → (factor 1) · carga 19,20.** W47: 22,56. Variación: −3,36.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,70 → 4,80. Matriz A/T/S/D: 4/5/5/5 → 5/5/4/5. El cuello de conexión aparece en varias economías. La flexibilidad, el respaldo y la reubicación ofrecen alternativas costosas a parte de la demanda. [R18](https://www.energy.gov/documents/202-26-52-eddystone-order) · [F2:S12](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439).
+
+Mantener E0 y neutralizar tendencia. Permisos y acceso siguen limitando el despliegue. Añadir el expediente español como C14. Para volver a ↑, cotejar deterioro de plazos, MW o cortes en condiciones comparables.
+
+C14 incorpora el RD 1032/2026 y el recurso anunciado por SpainDC el 25 de noviembre. La solicitud de suspensión está pendiente de resolución en el expediente revisado. El 80 % del artículo 8 se lee con sus reglas de cómputo, flexibilidad y almacenamiento. Los MW concedidos requieren prueba específica de entrada en servicio. Buscar acto cautelar, permiso, MW y consecuencia de proyecto. C46 (Irlanda) y C57 (procedimientos de grandes cargas) continúan dentro de Grid. Los disparadores de Loudoun, PJM y ERCOT conservan su ámbito. [BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) · [SpainDC](https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/).
+
+## Condiciones del evento al corte W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| G-A | Moratoria energética oficial o denegación de conexiónLoudoun,CPDIA>50MW. | PARCIAL | Acto energético o denegación de conexión (PARCIAL)<br>Loudoun como ámbito exigido (NO VERIFICABLE)<br>Proyecto de IA de más de 50 MW (NO VERIFICABLE)<br>Nexo causal entre acto y proyecto (NO VERIFICABLE)<br>El antecedente de pausa urbanística no completa el acto eléctrico. La norma española no sustituye Loudoun; no hay revalidación primaria nueva de proyecto/potencia.<br>H47:S24 · [F2:S12](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) |
+| G-B | PJM/ERCOT EEA≥2 por climatización yCPD en pico estival. | NO VERIFICABLE | EEA de nivel 2 o superior (NO VERIFICABLE)<br>PJM o ERCOT (NO VERIFICABLE)<br>Pico estival del periodo requerido (NO VERIFICABLE)<br>Causalidad conjunta climatización y CPD (NO VERIFICABLE)<br>La página estacional y la explicación de alertas no constituyen registro de ejecución estival con causa atribuida.<br>[R26](https://www.ercot.com/about/news/seasonal-updates) |
+| G-C | Orden vinculanteDOE/FERC/RTO/ISO aCPD/grandes cargas>50MW o generación asociada, autogeneración/corte≥4h. | PARCIAL | Orden vinculante de DOE (OBSERVADO)<br>Generación identificada superior a 50 MW (OBSERVADO)<br>Asociación causal con grandes cargas/CPD (PARCIAL)<br>Obligación de autogeneración o corte de al menos cuatro horas (NO VERIFICABLE)<br>Dos unidades de 380 MW y orden de disponibilidad/despacho. No se acredita la obligación específica ni las cuatro horas; solicitud PJM no es resolución.<br>[R18](https://www.energy.gov/documents/202-26-52-eddystone-order) · [F2:S14](https://www.pjm.com/) |
+| G-D | Curtailment forzoso efectivoOfgem/EirGrid,CPDIA comerciales operativos>100MW combinados. | NO VERIFICABLE | Instrucción de Ofgem o EirGrid (NO VERIFICABLE)<br>Corte forzoso efectivamente ejecutado (NO VERIFICABLE)<br>CPD de IA comerciales operativos (NO VERIFICABLE)<br>Más de 100 MW combinados (NO VERIFICABLE)<br>Explicación general de alertas y posibles cortes; faltan registro, destinatarios, potencia y ejecución.<br>[R27](https://www.eirgrid.ie/alerts) |
+| G-E | Moratoria hídricaEspaña/Irlanda bloquea licenciaCPDIA>50MW. | NO VERIFICABLE | Moratoria hídrica oficial (NO VERIFICABLE)<br>España o Irlanda (NO VERIFICABLE)<br>Bloqueo de licencia de CPD de IA (NO VERIFICABLE)<br>Proyecto superior a 50 MW y nexo hídrico (NO VERIFICABLE)<br>Los requisitos eléctricos y un recurso sectorial no acreditan una moratoria hídrica con bloqueo de licencia.<br>[F2:S12](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) · [F2:S13](https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/) |
+| G-F | Sanción/demandaCE desdeEED demuestraWUEsectorialmedioUE>0,5L/kWh. | NO VERIFICABLE | Sanción o demanda de la Comisión basada en EED (NO VERIFICABLE)<br>WUE sectorial medio de toda la UE (NO VERIFICABLE)<br>Más de 0,5 litros/kWh (NO VERIFICABLE)<br>Periodo y universo de cálculo compatibles (NO VERIFICABLE)<br>No se recupera acto ni media compatibles. La exigencia de sostenibilidad de una norma no mide ese promedio.<br>[F2:S12](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # Grid IA
 

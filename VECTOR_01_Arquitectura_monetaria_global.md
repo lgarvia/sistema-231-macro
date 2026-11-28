@@ -2,18 +2,18 @@
 presion: "🟠 ELEVADA"
 tendencia: "↑ Acelerando"
 tipo: vector
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
 triggers_activos: 0
-triggers_parciales: 1
-alcance_contadores: "W47: 25 condiciones íntegras; estados de tabla. Actividad jurídica separada de ejecución y de condiciones de evento."
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
-carga_primaria: 47.50
+triggers_parciales: 0
+alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
+revision_inventario: "2026-11-28"
+decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
+carga_primaria: 48.10
 estado_revision_W46: A_B_aplicadas_revision_local
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
-carga_primaria_subtotal_conocido: 47.50
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+carga_primaria_subtotal_conocido: 48.10
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -23,10 +23,62 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas14nov; JapónP3/altaC55"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# V01 — Liquidez y financiación
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**Carga primaria 48,10**. W47: 47,50. Variación: +0,60.
+
+Clasificación estructural de referencia W47: 🟠 ELEVADA · ↑ Acelerando. Las tendencias de cada evento se calibran en su ficha.
+
+| Evento | Carga |
+| --- | ---: |
+| [[Evento_E0_2026_08_16_Japon_Carry_Trade_y_Liquidez_Septiembre\|Japón / liquidez]] | 13,80 |
+| [[Evento_E0_2026_09_26_Deuda_Francesa_y_Fragmentacion_Europea\|Deuda francesa]] | 12,90 |
+| [[Evento_E0_2026_11_29_Elecciones_Espana_Gobernabilidad_Fiscal\|España / gobernabilidad fiscal]] | 7,00 |
+| [[Evento_E1_2026_11_05_Ajuste_Valoraciones_IA_y_Transmision_Financiera\|Valoraciones IA / transmisión financiera]] | 14,40 |
+
+## Condiciones propias W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| V01-01 | Spread de liquidez interbancaria > 15 bps durante 5 días hábiles consecutivos. | NO ACTIVADO EN COBERTURA | Proxy SOFR−IORB explícito; otros spreads sin auditar (PARCIAL)<br>Diferencial superior a quince puntos básicos en lo recuperado (NO CUMPLE EN COBERTURA)<br>Cinco días hábiles consecutivos para todo el universo (NO VERIFICABLE)<br>Los cuatro diferenciales observados son inferiores. El resultado se limita al proxy y fechas; no afirma normalidad interbancaria general.<br>[F2:S06](https://alfred.stlouisfed.org/series?seid=SOFR) · [F2:S07](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm) |
+| V01-02 | Uso de facilidades de repo de emergencia > $50 B sostenido por más de 5 días hábiles. | NO VERIFICABLE | Universo de facilidades repo de emergencia (NO VERIFICABLE)<br>Uso superior a 50.000 millones USD (NO VERIFICABLE)<br>Más de cinco días hábiles sostenidos (NO VERIFICABLE)<br>Serie diaria completa del periodo (NO VERIFICABLE)<br>H.4.1 semanal y cuatro días retrospectivos no reconstruyen la secuencia requerida de más de cinco días.<br>[F2:S05](https://www.federalreserve.gov/releases/h41/20261127/) · [R06](https://alfred.stlouisfed.org/release?rd=2026-09-25&rid=379) · [R07](https://alfred.stlouisfed.org/release?rd=2026-09-28&rid=379) · [R08](https://alfred.stlouisfed.org/release?rd=2026-09-29&rid=379) · [R09](https://alfred.stlouisfed.org/release?rd=2026-09-30&rid=379) |
+| V01-03 | Ratio de cobertura (bid-to-cover) en subastas de deuda a 10 Y/30 Y < 2.3 en dos emisiones sucesivas. | NO VERIFICABLE EN W48; ANTECEDENTE NO ACTIVA | Dos subastas elegibles UST 10Y/30Y en el antecedente (PARCIAL)<br>Nueva reapertura íntegra de resultados oficiales (NO VERIFICABLE)<br>Dos emisiones sucesivas con cobertura inferior a 2,3 (NO VERIFICABLE)<br>El antecedente W47 registra coberturas 2,46 y 2,36, ambas por encima de 2,3. En W48 quedó incompleta la recuperación de la serie; la laguna es de evidencia. No se presentan como comprobación primaria nueva ni se incluyen 3Y/20Y para completar la pareja.<br>[X02](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261110_1.pdf) · [X03](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_4.pdf) · H47:S57 · H47:S58 |
+| V01-04 | Rendimiento del bono soberano de referencia a 10 años > 5% sostenido por más de 10 días de negociación. | NO ACTIVADO EN COBERTURA | UST 10Y y TEC10 francés identificados (OBSERVADO)<br>UST 10Y superior al 5% en las últimas cuatro observaciones (NO CUMPLE EN COBERTURA)<br>TEC10 francés superior al 5% esta semana (NO CUMPLE EN COBERTURA)<br>Todo soberano o activación histórica fuera de la cobertura (NO VERIFICABLE)<br>UST 20/23/24/25 nov: 4,92/4,92/4,91/4,85%. Se interrumpe la secuencia actual sobre 5%; no se extrapola a todo país o episodio previo de más de diez sesiones.<br>[R11](https://fred.stlouisfed.org/series/DGS10) · [R20](https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-11-27) |
+
+## Observatorio W48
+
+C58 incorpora la ampliación de elegibilidad anunciada por el BCE, con aplicación prevista en junio de 2027. Usos, costes y colateral movilizado siguen pendientes. [BCE](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html).
+
+| Seguimiento | Prueba pendiente | Destino aplicado |
+| --- | --- | --- |
+| C35 · Gobernabilidad y ejecución fiscal española | Resultado y acuerdos hacia presupuesto y financiación. Falta prueba posterior al corte | Conservar ficha conjunta a 3,50. Opción de redefinir más adelante si aparece mecanismo fiscal autónomo |
+| C58 · Tokenización y colateral | Elegibilidad a uso, coste y colateral movilizado. Faltan operaciones, datos y requisitos finales | Observatorio V01. Evaluación T05 en fase 6 y horizonte del radar respetado |
+| C5/C26 · Pensiones y movilidad | Prestaciones, cotizaciones, renta y movilidad. Contrastar periodos y hogares comparables | Observatorio existente. Aplazar alta sobre déficit o renta inferidos |
+| C7/C29/C39/C56 · Capital, garantías y crédito | Caja, garantías y financiación por contraparte. Confirmar ejecución y origen de fondos | Integrar señales de IA en C22. Mantener crédito privado general en observatorio |
+| C8/C9/C31/C49 · Liquidez y gobernanza monetaria | Tipo, colateral y balance. Exigir resolución y efecto medible | Observatorio y radar cuando exista fecha. Continuidad de C9 dentro del canal de financiación de Japón |
+| C11/C15/C16/C19 · Riesgos autónomos aplazados | Pérdida crediticia, interrupción o acto soberano según el caso | Aplazar. Recuperables con prueba propia. Evitar duplicar Ormuz |
+| C28/C30 · Alta automática por publicación o conferencia | Requiere transmisión demostrable o condición concreta | Descartar el automatismo. Seguir fuentes útiles dentro de su ficha o radar |
+
+## Seguimiento de financiación francesa
+
+La subasta opcional de diciembre no se celebrará. El diferencial soberano homogéneo y la financiación bancaria son las pruebas próximas, junto con ejecución fiscal y la siguiente colocación confirmada. [AFT, aviso del 27-nov](https://www.aft.gouv.fr/fr/publications/communiques-presse/27112026-mise-jour-calendrier-dadjudication).
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # V01 — Liquidez y financiación
 

@@ -9,36 +9,66 @@ candidato_origen: "C55"
 vector: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
 source: "NVIDIA / SEC 8-K Item5.02"
 url: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-calibracion: "aplicada"
-presion_numerica: 2
-peso_estructural: 3.10
-factor_tendencia: 1
-tendencia_calibrada: "→"
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
+calibracion: aplicada
+presion_numerica: 1
+peso_estructural: 2.90
+factor_tendencia: 0.8
+tendencia_calibrada: "↓"
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
 revision_semanal_pendiente: false
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_inventario: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
-carga_primaria: 6.20
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; ajuste."
+carga_primaria: 2.32
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — Aprobo el paquete y vamos con la siguiente; B14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — alta C55 B14nov TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
+nivel_seguimiento_W48: "residual"
 ---
+
+# NVIDIA / sucesión
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V03 · P1 · peso 2,90 · ↓ (factor 0,8) · carga 2,32.** W47: 6,20. Variación: −3,88.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 3,10 → 2,90. Matriz A/T/S/D: 4/3/2/3 → 4/3/2/2. La reincorporación culmina la interinidad. El riesgo que queda en esta ficha es una investigación y verificación de continuidad de horizonte más acotado. [R01](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [F2:S02](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/).
+
+Mantener E0 residual y reducir presión y tendencia. La interinidad terminó el 22. Falta contraste de entregas o continuidad por producto o cliente y sigue abierta la investigación. Revisar posible absorción por V03 en el siguiente corte semanal.
+
+C55 sigue como E0 residual. El retorno efectivo del 22 consta en el 8-K publicado el 23. La investigación continúa. En el siguiente corte se revisarán entregas o continuidad por producto o cliente, consecuencias materiales de gobernanza y posible absorción por V03. [SEC, 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm).
+
+## Seguimiento cualitativo W48
+
+Cambio sustantivo del episodio; preparar menor presión y alivio para B. No cerrar automáticamente. Mandato: reincorporación efectiva resuelve interinidad. Roadmap/entregas: no comprobación por cliente posterior al retorno. Resultados/guía/cobro: trimestre anterior, sin nuevo 10-Q recuperado. Salida: investigación continúa y continuidad independiente pendiente. [R01](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [F2:S02](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/) · [F2:S04](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm).
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # NVIDIA / sucesión y continuidad operativa
 

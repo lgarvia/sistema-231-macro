@@ -2,18 +2,18 @@
 presion: "🟡 MODERADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
 triggers_activos: 0
 triggers_parciales: 0
-alcance_contadores: "W47: 25 condiciones íntegras; estados de tabla. Actividad jurídica separada de ejecución y de condiciones de evento."
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
-carga_primaria: 0
+alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
+revision_inventario: "2026-11-28"
+decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
+carga_primaria: 0.00
 estado_revision_W46: A_B_aplicadas_revision_local
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
-carga_primaria_subtotal_conocido: 0
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+carga_primaria_subtotal_conocido: 0.00
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -23,10 +23,47 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas14nov; JapónP3/altaC55"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# V05 — Actividad, adopción y distribución
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**Carga primaria 0,00**. W47: 0,00. Variación: 0,00.
+
+Clasificación estructural de referencia W47: 🟡 MODERADA · → Estable. Las tendencias de cada evento se calibran en su ficha.
+
+## Condiciones propias W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| V05-01 | Desviación anual del déficit neto de previsión social > 2% del PIB en una economía del G 7 o eurozona. | NO VERIFICABLE | Déficit neto anual de previsión social definido (NO VERIFICABLE)<br>Desviación superior al 2% del PIB (NO VERIFICABLE)<br>Economía G7 o eurozona y mismo ejercicio (NO VERIFICABLE)<br>Nómina y previsión fiscal general no son déficit neto consolidado de previsión social. Tampoco todo traspaso estatal es déficit equivalente.<br>[F2:S26](https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) · [F2:S11](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf) |
+| V05-02 | Caída del ratio de soporte demográfico por debajo de 1.4 cotizantes por pensionista sostenido durante un ejercicio fiscal completo. | NO VERIFICABLE | Referencia oficial de ratio con periodo mensual (PARCIAL)<br>Cotizantes y pensionistas con denominador conciliado (NO VERIFICABLE)<br>Ratio inferior a 1,4 (NO VERIFICABLE)<br>Persistencia durante ejercicio fiscal completo (NO VERIFICABLE)<br>El documento de afiliación no completa ejercicio, denominadores ni fecha exacta de publicación aquí; se mantiene como contexto, no activación o desactivación global.<br>[R28](https://bibliovirtual.inclusion.gob.es/documents/20121/0/202610%2BAfiliaci%C3%B3n%2Boct-26.pdf/427aa2e0-10cd-41c0-2815-84423e8f782c?t=1795158405710) · [F2:S26](https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026) |
+| V05-03 | Salida neta documentada de inversión corporativa (CAPEX de activos físicos) > $5 B anuales desde una jurisdicción industrial principal. | NO VERIFICABLE | Salida neta anual de CAPEX de activos físicos (NO VERIFICABLE)<br>Más de 5.000 millones USD (NO VERIFICABLE)<br>Jurisdicción industrial principal y flujos transfronterizos conciliados (NO VERIFICABLE)<br>Beneficio, IPI e inversión doméstica no identifican salida neta anual; acceso incompleto Eurostat no se rellena por inferencia.<br>[F2:S25](https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261127_1965949.html) · [F2:S30](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Business_-_statistics_on_profits_and_investment) |
+| V05-04 | Penetración de mercado de plataformas manufacturadas importadas de nueva generación (ej. VE) superando el 25% de la cuota local de forma sostenida por 6 meses. | NO VERIFICABLE | Plataforma importada de nueva generación (NO VERIFICABLE)<br>Cuota local superior al 25% (NO VERIFICABLE)<br>Seis meses sostenidos con mismo universo (NO VERIFICABLE)<br>Origen de fabricación y mercado identificados (NO VERIFICABLE)<br>La salvaguarda aporta preocupación industrial, no la serie requerida; propulsión no determina origen importado.<br>[F2:S20](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2564/IP_26_2564_EN.pdf) · [F2:S29](https://www.acea.auto/pc-registrations/new-car-registrations-5-4-in-october-2026-year-to-date-battery-electric-23-4-market-share/) |
+
+## Observatorio W48
+
+[[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos|C34]] se observa por producción, empleo y precio atribuibles. Los sensores industriales y de pensiones permanecen activos; carga primaria 0,00.
+
+| Seguimiento | Prueba pendiente | Destino aplicado |
+| --- | --- | --- |
+| C34 · Híbridos UE | Cuota a acceso y producción. Medir uso por origen, precios y volúmenes | Alta E0 en V04. Seguimiento secundario V05. |
+| C3/C4/C24/C25 · Industria, robótica, automoción y tareas | Producción en unidades, horas, coste por tarea, productividad y salarios con comparador | Mantener observatorio industrial existente. Seguimiento mensual o trimestral según serie |
+| C5/C26 · Pensiones y movilidad | Prestaciones, cotizaciones, renta y movilidad. Contrastar periodos y hogares comparables | Observatorio existente. Aplazar alta sobre déficit o renta inferidos |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # V05 — Actividad, adopción y distribución
 

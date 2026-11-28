@@ -7,39 +7,73 @@ vector: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
 moc: "[[MOC_Tecnologia]]"
 tags: [semiconductores, cowos, tsmc, hardware, ia, capex, hyperscalers]
 tipo: evento
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 estado: E0
 calibracion: aplicada
 presion_numerica: 4
 peso_estructural: 4.50
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
-factor_tendencia: 1.2
-tendencia_calibrada: "↑"
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+factor_tendencia: 1
+tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E0/P4/peso4.5/↑/V03"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
-carga_primaria: 21.600
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; ajuste."
+carga_primaria: 18.00
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# CoWoS
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V03 · P4 · peso 4,50 · → (factor 1) · carga 18,00.** W47: 21,60. Variación: −3,60.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,50 → 4,50. Matriz A/T/S/D: 4/5/5/4. Hay otros diseños de empaquetado. La sustitución para el volumen y el calendario del producto cubierto exige cualificación y capacidad disponible, todavía por acreditar. La hipótesis de aceleración se evalúa con plazos y entregas. [X01](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) · [F2:S04](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm).
+
+Mantener E0 y neutralizar tendencia. El cuello de empaquetado persiste. Para sostener ↑ se requiere empeoramiento comparable en plazo, rendimiento o entregas.
+
+C20, C21 y C37 siguen en observación V03. C33 continúa absorbido. Integrar evidencia de alternativas cuando identifique rendimiento, plazo, cliente y entrega.
+
+## Condiciones del evento al corte W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| C-A | Anuncio oficialAP7Chiayi retrasa equipamiento/conexión y producción más alláH1-2027. | NO VERIFICABLE | Anuncio oficial de TSMC sobre AP7/Chiayi (NO VERIFICABLE)<br>Retraso de equipamiento o conexión (NO VERIFICABLE)<br>Producción desplazada más allá del primer semestre de 2027 (NO VERIFICABLE)<br>Relación entre los hitos y el retraso (NO VERIFICABLE)<br>La reapertura de la transcripción falló. La ficha histórica y las previsiones de un tercero no sustituyen el anuncio exigido.<br>[X01](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) |
+| C-B | YieldsCoWoS-L causan entregasBlackwell20%bajo guíaQ4-2026. | PERIODO INCOMPLETO | Cuarto trimestre natural de 2026 concluido (PERIODO INCOMPLETO)<br>Guía y entregas comparables de Blackwell (NO VERIFICABLE)<br>Déficit del 20% (NO VERIFICABLE)<br>Causalidad atribuida a rendimientos CoWoS-L (NO VERIFICABLE)<br>Q3 FY27 terminó en octubre; no es el Q4 natural cerrado ni permite completar entregas finales o atribución técnica.<br>[F2:S04](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm) |
+| C-C | Recorte agregado>10%de guíaCAPEXhyperscalersQ3/Q4 señala freno físico en aceleradores. | NO VERIFICABLE | Universo fijo de hyperscalers (NO VERIFICABLE)<br>Guías Q3/Q4 previas y nuevas en bases homogéneas (NO VERIFICABLE)<br>Recorte agregado superior al 10% (NO VERIFICABLE)<br>Freno físico en aceleradores como causa (NO VERIFICABLE)<br>Se revisa la incompatibilidad de perímetros del antecedente. No se reconstruyó un agregado nuevo: anual/TTM/trimestre y leases/caja no se suman sin conciliación.<br>H47:S17 · H47:S18 · H47:S19 · H47:S20 |
+| C-D | Sobrecapacidad/contracción de pedidos→plazoCoWoS<20semanas generalizado. | NO VERIFICABLE | Plazo CoWoS inferior a veinte semanas (NO VERIFICABLE)<br>Condición generalizada del mercado (NO VERIFICABLE)<br>Sobrecapacidad o contracción de pedidos como causa (NO VERIFICABLE)<br>Anuncios de capacidad futura y comentarios históricos no entregan una serie actual comparable de plazos.<br>[X01](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # CoWoS
 

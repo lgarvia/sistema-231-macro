@@ -1,3 +1,65 @@
+# Inventario y vectores · W48
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**14 eventos vigentes, todos calibrados (11 E0 y 3 E1). Carga primaria 168,92.** Frente a W47: 171,76 → 168,92 (−2,84).
+
+Alta única [[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos|C34, salvaguarda UE sobre híbridos]]. Continúan las 13 fichas anteriores. C55 queda en observación residual. Cierres, archivos y ascensos a E1 en W48: 0.
+
+| Evento | Clase | Vector | P | Peso | Tendencia | Factor | W47 | W48 | Δ |
+| --- | --- | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
+| [[Evento_E0_2026_07_08_Grid_Stress_IA\|Grid IA]] | E0 | V02 | 4 | 4,80 | → | 1 | 22,56 | 19,20 | −3,36 |
+| [[Evento_E0_2026_08_16_Japon_Carry_Trade_y_Liquidez_Septiembre\|Japón / liquidez]] | E0 | V01 | 3 | 4,60 | → | 1 | 13,80 | 13,80 | 0,00 |
+| [[Evento_E0_2026_09_19_Visita_Xi_EEUU\|EE. UU.–China / ejecución]] | E0 | V06 | 2 | 3,60 | → | 1 | 7,20 | 7,20 | 0,00 |
+| [[Evento_E0_2026_09_26_Deuda_Francesa_y_Fragmentacion_Europea\|Deuda francesa]] | E0 | V01 | 3 | 4,30 | → | 1 | 12,90 | 12,90 | 0,00 |
+| [[Evento_E0_2026_09_26_Gas_Europeo_Invierno\|Gas europeo / invierno]] | E0 | V02 | 3 | 4,00 | → | 1 | 12,00 | 12,00 | 0,00 |
+| [[Evento_E0_2026_10_16_China_Controles_Exportacion_Tecnologica\|Registro tecnológico chino]] | E0 | V04 | 2 | 3,50 | → | 1 | 7,00 | 7,00 | 0,00 |
+| [[Evento_E0_2026_11_11_NVIDIA_Sucesion_y_Continuidad_Operativa\|NVIDIA / sucesión]] | E0 | V03 | 1 | 2,90 | ↓ | 0,8 | 6,20 | 2,32 | −3,88 |
+| [[Evento_E0_2026_11_19_US_Acceso_Remoto_Computo_Avanzado\|Acceso remoto a cómputo avanzado]] | E0 | V04 | 3 | 4,30 | → | 1 | 12,90 | 12,90 | 0,00 |
+| [[Evento_E0_2026_11_29_Elecciones_Espana_Gobernabilidad_Fiscal\|España / gobernabilidad fiscal]] | E0 | V01 | 2 | 3,50 | → | 1 | 6,40 | 7,00 | +0,60 |
+| [[Evento_E0_2026_CoWoS_Capacity\|CoWoS]] | E0 | V03 | 4 | 4,50 | → | 1 | 21,60 | 18,00 | −3,60 |
+| [[Evento_E1_2026_06_15_Lloyds_War_Risk_Ormuz_BabelMandeb\|Riesgo marítimo]] | E1 | V02 | 4 | 4,80 | → | 1 | 18,40 | 19,20 | +0,80 |
+| [[Evento_E1_2026_07_24_US_Tariff_Stack\|Tariff Stack]] | E1 | V04 | 4 | 4,10 | → | 1 | 16,40 | 16,40 | 0,00 |
+| [[Evento_E1_2026_11_05_Ajuste_Valoraciones_IA_y_Transmision_Financiera\|Valoraciones IA / transmisión financiera]] | E1 | V01 | 3 | 4,80 | → | 1 | 14,40 | 14,40 | 0,00 |
+| [[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos\|Salvaguarda UE sobre híbridos]] | E0 | V04 | 2 | 3,30 | → | 1 | Alta | 6,60 | +6,60 |
+
+## Carga primaria por vector
+
+| Vector | W47 | W48 | Δ |
+| --- | ---: | ---: | ---: |
+| [[VECTOR_01_Arquitectura_monetaria_global\|V01]] | 47,50 | 48,10 | +0,60 |
+| [[VECTOR_02_Energia_y_nodos_geoeconomicos\|V02]] | 52,96 | 50,40 | −2,56 |
+| [[VECTOR_03_Semiconductores_y_soberania_tecnologica\|V03]] | 27,80 | 20,32 | −7,48 |
+| [[VECTOR_04_Reconfiguracion_del_comercio_global\|V04]] | 36,30 | 42,90 | +6,60 |
+| [[VECTOR_05_Transformacion_industrial_y_demografia\|V05]] | 0,00 | 0,00 | 0,00 |
+| [[VECTOR_06_Orden_geopolitico_y_esferas_de_influencia\|V06]] | 7,20 | 7,20 | 0,00 |
+| **Total** | **171,76** | **168,92** | **−2,84** |
+
+## Decisiones aplicadas
+
+| Paso | Carga | Variación |
+|---|---:|---:|
+| W47 | 171,76 | |
+| Pesos A | 173,24 | +1,48 |
+| Presión y tendencias B | 162,32 | −10,92 |
+| Alta C34 | **168,92** | +6,60 |
+
+El expediente español C14 está en [[Evento_E0_2026_07_08_Grid_Stress_IA|Grid]] y V02. C27, C58, C6 y C60 siguen en los observatorios correspondientes. El detalle de cada condición figura en la ficha o vector que la define.
+
+Las seis formulaciones de W48 están aprobadas y aplicadas. Los grados de soporte se conservan y cada ficha actualiza su formulación, contraste y prueba operativa. Véase el [[TESIS_00_Indice|índice de tesis]].
+
+El [[Radar_Eventos_2026_11|Radar W48]] recoge 49 hitos abiertos, seis observatorios y 76 resoluciones acumuladas. Horizonte inclusivo del 28-nov-2026 al 27-ene-2027.
+
+W48 aprobada para publicación en GitHub.
+
+[[ACTUALIZACION_SEMANAL_231_2026_11_29|Precierre W48]] · [[VECTOR_00_Indice|Inventario y cargas]] · [[SALUD_DEL_SISTEMA|Salud]] · [[Radar_Eventos_2026_11|Radar]] · [[TESIS_00_Indice|Tesis]].
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
+
 # Inventario y vectores — W47
 
 > Precierre W47 · nominal 22-nov-2026 · corte factual 2026-11-21 18:11:49 Europe/Madrid. Aplicación local 2026-11-22T00:33:37+01:00; TASK390. A y selección de inventario aprobadas por Luis: «Perfecto. Adelante con todo». C23: alta y calibración aprobadas por Luis22nov («Si»); P3/peso4,30/→factor1, carga12,90. Aplicación final 2026-11-22T00:41:56+01:00. No incorpora hechos posteriores al corte. Publicación autorizada por Luis22nov («Perfecto. Publica»); recepción remota verificada por separado.

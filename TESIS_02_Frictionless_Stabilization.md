@@ -3,16 +3,16 @@ tipo: tesis_estructural
 id: TESIS_02
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-11-22"
-corte_factual_actual: "2026-11-21 18:11:49 Europe/Madrid"
-corte_factual_previo: "2026-11-14 21:49:38 Europe/Madrid"
-alcance_actualizacion: "Revisión interpretativa TASK391 aprobada; formulación, pruebas y soporte por afirmación actualizados; mismo corte W47"
+ultima_actualizacion: "2026-11-28"
+corte_factual_actual: "2026-11-28T18:47:15+01:00"
+corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
-revision_interpretativa: "Luis el 22 de noviembre — Perfecto. Adelante con todo; seis revisiones aprobadas TASK391"
-soporte_alcance: "Coerción selectiva; estabilización material por sector en validación; coordinación no acreditada"
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+revision_interpretativa: "W48 aprobada por Luis Garvía."
+soporte_alcance: "Coerción selectiva documentada. Estabilización material por sector y coordinación de mercados en validación."
+revision_inventario: "2026-11-28"
+decision_inventario: "W48: alta C34 y continuidad de las 13 fichas previas."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
 revision_soporte_W47: "Conservado por alcance: apoyo y contrapesos expuestos, no conteo de noticias o carga"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
@@ -21,13 +21,44 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22_TASK391"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
-decision_revision_tesis: "Luis — Perfecto. Adelante con todo; paquete completo presentado22nov TASK391"
-aplicacion_revision_tesis: "2026-11-22T14:48:45+01:00"
-estado_revision_tesis: "aplicada_publicacion_autorizada"
+decision_revision_tesis: "Aprobada por Luis Garvía para W48."
+aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
+estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# TESIS_02: Coerción modular y estabilización táctica
+
+> Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
+
+**Moderado-alto · Vigente.** Coerción selectiva documentada. Estabilización material por sector y coordinación de mercados en validación.
+
+## 1. Definición vigente
+
+Los acuerdos pueden dar lugar tanto a excepciones como a restricciones delimitadas. La estabilización se confirma por la continuidad material de flujos comparables. La coordinación documentada de una medida comercial tiene el alcance de ese instrumento.
+
+## Contraste factual W48
+
+**Evidencia y contrapeso.** MOFCOM 59/2026 prolonga del 28 de noviembre al 27 de enero la suspensión de un apartado concreto del régimen de bienes de doble uso hacia EE. UU. En otra relación comercial, la Comisión vincula la salvaguarda de híbridos con el entendimiento del 9 de octubre con China. Ahora se ha podido consultar el Reglamento 2026/2614 directamente. Los artículos 1–2 especifican las excepciones y los periodos de cuota, el artículo 5 exige certificado para origen chino y el anexo II aporta los números de orden. La medida entra en vigor el 1 de diciembre. Esta secuencia acredita negociación y diseño jurídico. La preservación de entregas es una hipótesis distinta que se comprobará con la aplicación. [MOFCOM 59/2026](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html) · [Comisión, salvaguarda](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2564/IP_26_2564_EN.pdf) · [Reglamento (UE) 2026/2614](https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj).
+
+## Prueba operativa W48
+
+C27 y C34 son comparaciones separadas. Para minerales, cotejar licencias, envíos y tiempos por mineral. Para híbridos, cruzar por código TARIC, origen y periodo unidades admitidas, cuota utilizada y precio. Comparar, cuando los datos lo permitan, con productos u orígenes de exposición distinta y controlar estacionalidad y reasignación. Las series de comercio y las de mercado financiero conservan pruebas causales propias. La hipótesis de un ajuste gradual de la IA puede contrastarse frente a un ajuste descentralizado por resultados, tipos, expectativas y caja. Atribuir intención común exigiría identificar actores y decisiones.
+
+## Criterios de validación o refutación
+
+| Afirmación | Refuerza | Debilita o delimita |
+|---|---|---|
+| Coerción modular | Combinación efectiva de aranceles, controles y acuerdos selectivos | Retirada duradera de coerción o ruptura total que sustituya el patrón modular |
+| Estabilización táctica | Acuerdos ejecutados que sostienen entregas y flujos críticos durante un periodo comparable | Incumplimiento, interrupción persistente o costes que impiden preservar esos flujos |
+| Transmisión española | Cambios sectoriales atribuibles a medidas concretas | Ausencia de efecto diferencial o explicación alternativa suficiente |
+
+---
+
+## Historial de cortes previos
 
 # TESIS_02: Coerción modular y estabilización táctica
 

@@ -4,8 +4,8 @@ fecha: 2026-11-05
 tipo: evento
 estado: E1
 vector: "[[VECTOR_01_Arquitectura_monetaria_global]]"
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 origen_alta: "C22 — B recomendada aprobada por Luis08-nov; TASK307"
 calibracion: aplicada
 presion_numerica: 3
@@ -13,31 +13,60 @@ peso_estructural: 4.80
 factor_tendencia: 1
 tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 tags: [ia, valoraciones, financiacion, inversion, mercados]
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E1/P3/peso4.80/→/V01"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
 carga_primaria: 14.40
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# Valoraciones IA / transmisión financiera
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E1 · V01 · P3 · peso 4,80 · → (factor 1) · carga 14,40.** W47: 14,40. Variación: 0,00.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,80 → 4,80. Matriz A/T/S/D: 5/5/4/5. Los contratos, garantías y cobros enlazan proveedores, clientes y financiadores. La captación efectiva mantiene vías alternativas. El retorno de un directivo modifica otra ficha. [R12](https://fred.stlouisfed.org/series/NASDAQCOM) · [F2:S04](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm) · H47:R08.
+
+Mantener E1. Mantener vigilancia de garantías, cobros y financiación. La vuelta del fundador solo afecta directamente a la ficha de sucesión. Revisar contratos y caja por contraparte.
+
+C7/C29/C39/C56 alimentan C22 cuando el dato de IA identifica exposición, caja, garantías o financiación por contraparte. El crédito privado general continúa en la observación de V01.
+
+## Seguimiento cualitativo W48
+
+Continúa el episodio con evidencia mixta; no crisis general o normalización certificadas. Precios: caída del 20, rebote del 23 y retroceso posterior; falta el 27. Capital/garantías: antecedentes contractuales, sin pérdida máxima pagada. Inversión/caja: periodo anterior y perímetros distintos. Alivio/salida: rebote y financiación no prueban retorno sostenible. [R12](https://fred.stlouisfed.org/series/NASDAQCOM) · [F2:S04](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm) · H47:R08.
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # Ajuste de valoraciones IA y transmisión financiera
 

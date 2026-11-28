@@ -2,45 +2,74 @@
 titulo: "España / elecciones y ejecución fiscal"
 tipo: evento
 estado: E0
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 calibracion: aplicada
 presion_numerica: 2
-peso_estructural: 3.20
+peso_estructural: 3.50
 factor_tendencia: 1
 tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
 fecha: 2026-10-10
 fecha_hito: 2026-11-29
 vector: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 origen_alta: "C35 — selección/calibración Luis, TASK_202"
 tags: [espana, elecciones, gobernabilidad, politica-fiscal]
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
-revision_inventario: "2026-11-22"
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+revision_inventario: "2026-11-28"
 decision_inventario: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E0/P2/peso3.5/→/V01"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
-carga_primaria: 6.40
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
+carga_primaria: 7.00
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — retirar Urda y absorber DeepSeek;TASK271"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# España / gobernabilidad fiscal
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V01 · P2 · peso 3,50 · → (factor 1) · carga 7,00.** W47: 6,40. Variación: +0,60.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 3,20 → 3,50. Matriz A/T/S/D: 3/3/3/4 → 3/4/3/4. La evaluación europea hace concreta la transmisión de la capacidad de acordar y ejecutar un presupuesto a la respuesta fiscal de 2026–2027. [R19](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742) · [F2:S10](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf) · [F2:S11](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf).
+
+Mantener E0 con alcance fiscal. Conservar gobernabilidad y ejecución presupuestaria en una sola ficha a 3,50. La elección del 29 queda después del corte. La próxima prueba es el resultado, la capacidad de acuerdo y la respuesta fiscal documentada.
+
+C35 conserva el mismo expediente para gobernabilidad y ejecución fiscal. La elección del 29 se encuentra después del corte. El seguimiento exige resultado, capacidad de acuerdo y respuesta fiscal documentada.
+
+## Seguimiento cualitativo W48
+
+El diagnóstico fiscal puede ampliar el menú B; no se asimila a resultado electoral. Calendario: elección futura. Mayorías/gobierno: sin resultado al corte. Capacidad presupuestaria/financiación: no efecto atribuible a elección futura. Fiscalidad previa: evaluación europea real, separada de esa causalidad. [R19](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742) · [F2:S10](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf) · [F2:S11](https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf).
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # España / elecciones y ejecución fiscal
 

@@ -3,16 +3,16 @@ tipo: tesis_estructural
 id: TESIS_06
 estado: vigente
 soporte: alto
-soporte_alcance: "Alto solo para dependencia física; interdependencia financiera moderado; restricción marginal y retorno por validar"
-ultima_actualizacion: "2026-11-22"
-corte_factual_actual: "2026-11-21 18:11:49 Europe/Madrid"
-corte_factual_previo: "2026-11-14 21:49:38 Europe/Madrid"
-alcance_actualizacion: "Revisión interpretativa TASK391 aprobada; formulación, pruebas y soporte por afirmación actualizados; mismo corte W47"
+soporte_alcance: "Alto para dependencia física. Interdependencia financiera concreta con soporte moderado. Cuello marginal y retorno por validar."
+ultima_actualizacion: "2026-11-28"
+corte_factual_actual: "2026-11-28T18:47:15+01:00"
+corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
-revision_interpretativa: "Luis el 22 de noviembre — Perfecto. Adelante con todo; seis revisiones aprobadas TASK391"
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+revision_interpretativa: "W48 aprobada por Luis Garvía."
+revision_inventario: "2026-11-28"
+decision_inventario: "W48: alta C34 y continuidad de las 13 fichas previas."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
 revision_soporte_W47: "Conservado por alcance: apoyo y contrapesos expuestos, no conteo de noticias o carga"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
@@ -21,14 +21,47 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22_TASK391"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
-decision_revision_tesis: "Luis — Perfecto. Adelante con todo; paquete completo presentado22nov TASK391"
-aplicacion_revision_tesis: "2026-11-22T14:48:45+01:00"
-estado_revision_tesis: "aplicada_publicacion_autorizada"
+decision_revision_tesis: "Aprobada por Luis Garvía para W48."
+aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
+estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
 soporte_por_componente: {"dependencia_fisica": "alto", "interdependencia_financiera_concreta": "moderado", "restriccion_marginal": "en_validacion_por_proyecto", "rentabilidad_productividad": "en_validacion_por_operador_y_tarea"}
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# TESIS_06: IA: capacidad física, financiación y conversión en valor
+
+> Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
+
+**Alto (dependencia física) · Vigente.** Alto para dependencia física. Interdependencia financiera concreta con soporte moderado. Cuello marginal y retorno por validar.
+
+## 1. Definición vigente
+
+La rentabilidad de un despliegue depende de poner en servicio capacidad utilizable, cobrar por su uso y financiar reposición y obligaciones. El cuello físico y la dependencia financiera se localizan por proyecto y contraparte. La utilidad tecnológica y el retorno del proveedor, del operador y del cliente se miden por separado.
+
+## Contraste factual W48
+
+**Evidencia y contrapeso.** El RD 1032/2026 identifica requisitos concretos de electricidad para centros de datos en España, con referencias al 80 % y reglas de cómputo, almacenamiento y transición. El recurso anunciado por SpainDC acredita una solicitud de suspensión. El efecto sobre MW conectados y plazos se medirá por proyecto. CoWoS sigue en P4 en el inventario W48. El paso a tendencia neutral recoge la falta de una serie comparable de deterioro en plazos, rendimientos o entregas. [BOE, artículos 7–8](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) · [SpainDC, recurso anunciado](https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/).
+
+El 8-K acredita el retorno de Huang el 22. Para el canal financiero, el comentario del trimestre cerrado el 25 de octubre identifica un máximo bruto de garantías de **118.000 millones de dólares**, con **105.000 millones** de apoyo crediticio asociado a SB Energy. NVIDIA declara que hasta la fecha del informe no había realizado pagos por esas garantías. En el mismo trimestre informa de **48.300 millones** de caja de explotación y **64 días de cobro**, frente a 60 en el trimestre anterior. El máximo contingente, la caja del trimestre y el plazo de cobro describen fenómenos distintos. La comparación con AIG orienta la identificación de dependencia común por contraparte, condiciones de ejecución y capacidad de absorción. La analogía se recoge como hipótesis de Luis Garvía. [SEC, 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [SEC, comentario financiero](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm).
+
+## Prueba operativa W48
+
+La analogía ferroviaria se traduce en tres cuentas distintas. Del fabricante, entrega, aceptación y cobro. Del operador, MW firmes, capacidad utilizable, utilización facturada, caja y reposición. Del cliente final, ahorro o ingreso por tarea a calidad comparable, incluido mantenimiento. En financiación, identificar quién aporta fondos, compra, garantiza y paga, y comparar con clientes financiados por caja independiente. Una fricción eléctrica resuelta con flexibilidad efectiva o empaquetado alternativo entregado a escala debilitaría la atribución del cuello a ese recurso. La continuidad de caja y la financiación independiente en una misma cadena limitarían la hipótesis de fragilidad.
+
+## Criterios de validación o refutación
+
+| Afirmación / alcance | Refuerza | Debilita o delimita |
+|---|---|---|
+| Dependencia física — alto | Restricciones verificadas de capacidad, entregas, electricidad, agua o permisos | Eficiencia y capacidad suficiente reducen escasez o congestión, sin eliminar toda dependencia física |
+| Fragilidad financiera — hipótesis | Aplazamientos atribuibles a financiación, compromisos incompatibles con caja y acceso sostenible a capital | Inversión financiada y retornos sostenibles por empresa/proyecto |
+| Productividad y autonomía — validación condicionada | Uso recurrente con menor coste total, calidad suficiente y dependencias externas reducidas por capa | Bajo uso, retornos ausentes, mantenimiento elevado o sustitución de una dependencia por otra |
+
+---
+
+## Historial de cortes previos
 
 # TESIS_06: IA: capacidad física, financiación y conversión en valor
 

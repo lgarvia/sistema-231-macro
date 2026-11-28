@@ -3,16 +3,16 @@ tipo: tesis_estructural
 id: TESIS_04
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-11-22"
-corte_factual_actual: "2026-11-21 18:11:49 Europe/Madrid"
-corte_factual_previo: "2026-11-14 21:49:38 Europe/Madrid"
-alcance_actualizacion: "Revisión interpretativa TASK391 aprobada; formulación, pruebas y soporte por afirmación actualizados; mismo corte W47"
+ultima_actualizacion: "2026-11-28"
+corte_factual_actual: "2026-11-28T18:47:15+01:00"
+corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
-revision_interpretativa: "Luis el 22 de noviembre — Perfecto. Adelante con todo; seis revisiones aprobadas TASK391"
-soporte_alcance: "Vulnerabilidad y coste de resiliencia; reordenación logística ejecutada en validación"
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+revision_interpretativa: "W48 aprobada por Luis Garvía."
+soporte_alcance: "Vulnerabilidad y coste de continuidad. Reasignación de flujos persistente en validación."
+revision_inventario: "2026-11-28"
+decision_inventario: "W48: alta C34 y continuidad de las 13 fichas previas."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
 revision_soporte_W47: "Conservado por alcance: apoyo y contrapesos expuestos, no conteo de noticias o carga"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
@@ -21,13 +21,44 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22_TASK391"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
-decision_revision_tesis: "Luis — Perfecto. Adelante con todo; paquete completo presentado22nov TASK391"
-aplicacion_revision_tesis: "2026-11-22T14:48:45+01:00"
-estado_revision_tesis: "aplicada_publicacion_autorizada"
+decision_revision_tesis: "Aprobada por Luis Garvía para W48."
+aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
+estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# TESIS_04: Multipolaridad logística
+
+> Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
+
+**Moderado-alto · Vigente.** Vulnerabilidad y coste de continuidad. Reasignación de flujos persistente en validación.
+
+## 1. Definición vigente
+
+Un corredor puede seguir prestando servicio con más coste, plazo o capital inmovilizado. La reordenación logística se acredita cuando una alternativa empieza a transportar flujos persistentes, con capacidad efectivamente utilizada y nuevos contratos o derechos de acceso.
+
+## Contraste factual W48
+
+**Evidencia y contrapeso.** El informe JMIC del 26 aporta incidentes de Ormuz y Golfo de Omán, y distingue tránsitos facilitados de los visibles en AIS. Esa diferencia impide empalmar ambos recuentos o usarlos como una serie homogénea de suministro energético. La disponibilidad de gas comunicada por el regulador alemán, pese a la bajada de inventarios, aporta un contrapeso en otra geografía y otro mercado. La causalidad desde un estrecho hasta un importador concreto exige contrato, ruta, carga y entrega. [JMIC 117](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) · [Bundesnetzagentur, evaluación del 27 conservada en fase 2](https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/artikel.html).
+
+## Prueba operativa W48
+
+Para cada corredor, comparar el mismo tipo de carga, origen–destino, periodo y cobertura de identificación. Medir volumen entregado, tiempo, prima, coste total e inventario. Después, medir la cuota realmente trasladada a la alternativa. Un descenso en señales AIS con entregas estables obligaría a revisar la medida. Una alternativa anunciada con flujos aún concentrados en la ruta previa dejaría abierta la reordenación. Las declaraciones de Shenzhen orientan qué acuerdos buscar.
+
+## Criterios de validación o refutación
+
+| Mecanismo | Refuerza | Debilita o delimita |
+|---|---|---|
+| Vulnerabilidad logística | Desvíos persistentes, cobertura retirada, primas verificadas o interrupción física con duración | Normalización duradera de rutas, cobertura, tiempos y costes |
+| Autonomía efectiva | Sustitución operativa mediante proveedores, rutas o inventarios utilizables | Alternativas sólo anunciadas o dependencia trasladada sin redundancia efectiva |
+| Transmisión española | Cambios de suministro y costes atribuibles que afectan actividad | Sustitución eficaz que amortigua interrupciones o ausencia de impacto diferencial |
+
+---
+
+## Historial de cortes previos
 
 # TESIS_04: Multipolaridad logística
 

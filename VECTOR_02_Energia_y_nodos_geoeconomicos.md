@@ -2,18 +2,18 @@
 presion: "🔴 CRÍTICA"
 tendencia: "↑ Acelerando"
 tipo: vector
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
 triggers_activos: 1
-triggers_parciales: 0
-alcance_contadores: "W47: 25 condiciones íntegras; estados de tabla. Actividad jurídica separada de ejecución y de condiciones de evento."
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
-carga_primaria: 52.960
+triggers_parciales: 1
+alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
+revision_inventario: "2026-11-28"
+decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
+carga_primaria: 50.40
 estado_revision_W46: A_B_aplicadas_revision_local
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
-carga_primaria_subtotal_conocido: 52.960
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+carga_primaria_subtotal_conocido: 50.40
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -23,10 +23,55 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas14nov; JapónP3/altaC55"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# V02 — Electricidad, gas y corredores
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**Carga primaria 50,40**. W47: 52,96. Variación: −2,56.
+
+Clasificación estructural de referencia W47: 🔴 CRÍTICA · ↑ Acelerando. Las tendencias de cada evento se calibran en su ficha.
+
+| Evento | Carga |
+| --- | ---: |
+| [[Evento_E0_2026_07_08_Grid_Stress_IA\|Grid IA]] | 19,20 |
+| [[Evento_E0_2026_09_26_Gas_Europeo_Invierno\|Gas europeo / invierno]] | 12,00 |
+| [[Evento_E1_2026_06_15_Lloyds_War_Risk_Ormuz_BabelMandeb\|Riesgo marítimo]] | 19,20 |
+
+## Condiciones propias W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| V02-01 | Incremento de las primas de seguro de guerra marítimo > 0.5% del valor del buque por tránsito. | NO VERIFICABLE | Incremento de prima, distinto del nivel de M-A (NO VERIFICABLE)<br>Más de 0,5% del valor del buque por tránsito (NO VERIFICABLE)<br>Corredor, periodo y póliza comparables (NO VERIFICABLE)<br>No hay serie homogénea de variación de primas; el número de ataques no la sustituye.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) · [R14](https://lmalloyds.com/specialist_area/marine/) |
+| V02-02 | Caída en el tránsito de buques energéticos en chokepoints > 20% en promedio móvil de 14 días. | PARCIAL | Tabla de tránsitos de petroleros y resumen de tráfico (PARCIAL)<br>Promedio móvil de catorce días homogéneos (NO VERIFICABLE)<br>Caída superior al 20% en población energética comparable (NO VERIFICABLE)<br>Chokepoint y base de comparación conciliados (NO VERIFICABLE)<br>Hay nueva cobertura parcial; tráfico facilitado y AIS no facilitado usan poblaciones distintas. No se suman ni se extienden cuatro/siete días a catorce.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| V02-03 | Daño estructural físico confirmado en terminales clave de exportación que reduzca la capacidad global en > 1 M bpd. | NO VERIFICABLE | Daño estructural confirmado en terminal exportadora clave (NO VERIFICABLE)<br>Reducción global superior a un millón de barriles diarios (NO VERIFICABLE)<br>Nexo y duración de pérdida de capacidad (NO VERIFICABLE)<br>Incidentes y declaraciones sobre puertos/refinería no aportan daño terminal confirmado con pérdida global requerida.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| V02-04 | Desvío de más del 30% del volumen nominal del tráfico naviero regular hacia rutas alternativas de larga distancia. | NO VERIFICABLE | Más del 30% del volumen nominal regular (NO VERIFICABLE)<br>Desvío hacia rutas alternativas de larga distancia (NO VERIFICABLE)<br>Denominador, periodo y rutas definidos (NO VERIFICABLE)<br>Congestión y tránsito reducido no identifican volumen nominal desviado ni itinerario alternativo.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| V02-05 | Orden 202(c), EEA 3 o instrucción equivalente que obligue a despachar generación fuera de régimen ordinario, activar respaldo o interrumpir grandes cargas para preservar la fiabilidad del sistema. | ACTIVO JURÍDICO | Orden 202(c) vinculante (OBSERVADO)<br>Disponibilidad y despacho por fiabilidad fuera de retirada ordinaria (OBSERVADO)<br>Vigencia que incluye el corte (OBSERVADO)<br>Operación efectiva de cada hora, comprobación separada (NO VERIFICABLE)<br>La orden A–H conserva activación jurídica del vector; no se extiende a un corte de CPD ni completa G-C.<br>[R18](https://www.energy.gov/documents/202-26-52-eddystone-order) |
+
+## Observatorio W48
+
+C14 incorpora el RD 1032/2026 y el recurso anunciado por SpainDC el 25 de noviembre. La solicitud de suspensión está pendiente de resolución en el expediente revisado. El 80 % del artículo 8 se lee con sus reglas de cómputo, flexibilidad y almacenamiento. Los MW concedidos requieren prueba específica de entrada en servicio. Buscar acto cautelar, permiso, MW y consecuencia de proyecto. C46 (Irlanda) y C57 (procedimientos de grandes cargas) continúan dentro de Grid. Los disparadores de Loudoun, PJM y ERCOT conservan su ámbito. [BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24439) · [SpainDC](https://spaindc.com/spaindc-recurre-ante-el-tribunal-supremo-el-real-decreto-y-solicita-su-suspension-cautelar/).
+
+| Seguimiento | Prueba pendiente | Destino aplicado |
+| --- | --- | --- |
+| C14 · Acceso de centros de datos en España | Requisito de acceso a diseño, coste y retraso. Buscar decisión cautelar, permiso/MW y consecuencia de proyecto | Integrar en Grid y observatorio V02. Conservar el objeto español diferenciado de los disparadores estadounidenses |
+| C46/C57 · Irlanda y procedimientos de grandes cargas | Código, permiso u orden a ejecución. Verificar vigencia, MW, horas y causa | Integrar en Grid. Evitar una segunda ficha de red por instrumento |
+| C32/C52/C54 · Señales marítimas, tasas y exclusiones | Navegación, seguro o coste comercial. Cuantificar cada efecto en la unidad que corresponda | C32 dentro de riesgo marítimo. C52/C54 en Tariff según instrumento y efecto |
+| C11/C15/C16/C19 · Riesgos autónomos aplazados | Pérdida crediticia, interrupción o acto soberano según el caso | Aplazar. Recuperables con prueba propia. Evitar duplicar Ormuz |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # V02 — Electricidad, gas y corredores
 

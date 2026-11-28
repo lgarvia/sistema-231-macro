@@ -8,9 +8,9 @@ vector: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
 estado: "E0"
 estado_seguimiento: "en_observacion"
 candidato_origen: "C23"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
-calibracion: "aplicada"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
+calibracion: aplicada
 presion_numerica: 3
 peso_estructural: 4.30
 tendencia_calibrada: "→"
@@ -22,17 +22,47 @@ revision_semanal_pendiente: false
 aplicacion_inventario: "2026-11-22T00:33:37+01:00"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 estado_revision_W47: "completa_publicacion_autorizada"
-decision_peso: "Luis — Si; peso4,30 de altaC23 explícito22nov TASK390"
-fecha_decision_peso: "2026-11-22"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+fecha_decision_peso: "2026-11-28"
 fecha_decision_calibracion: "2026-11-22"
 aplicacion_calibracion: "2026-11-22T00:41:56+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — Perfecto. Adelante con todo; alta C23 E0/V04 autorizada22nov TASK390"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+revision_inventario: "2026-11-28"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
 ---
+
+# Acceso remoto a cómputo avanzado
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V04 · P3 · peso 4,30 · → (factor 1) · carga 12,90.** W47: 12,90. Variación: 0,00.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,30 → 4,30. Matriz A/T/S/D: 5/4/4/4. La regla estadounidense alcanza cadenas de servicio en varios países y mantiene cobertura delimitada. Los expedientes y el uso de alternativas permitirán revisar transmisión o sustitución. [R02](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm).
+
+Mantener E0. Vigencia jurídica del control de acceso remoto y efectos materiales pendientes. Pedir licencias, contratos y entregas afectadas.
+
+## Seguimiento cualitativo W48
+
+E0 de seguimiento, sin denegación o corte universal demostrados. Aplicación jurídica: norma y fecha verificadas, alcance delimitado. Fricción material: falta operador/cliente/licencia con efecto corroborado. Alivio: las excepciones no son acceso efectivamente concedido. Escalada: expediente y efecto causal todavía necesarios. [R02](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm).
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # EE. UU.: acceso remoto a cómputo avanzado
 

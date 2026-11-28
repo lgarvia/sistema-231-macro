@@ -2,18 +2,18 @@
 presion: "🔴 CRÍTICA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
 triggers_activos: 1
 triggers_parciales: 0
-alcance_contadores: "W47: 25 condiciones íntegras; estados de tabla. Actividad jurídica separada de ejecución y de condiciones de evento."
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
-carga_primaria: 36.30
+alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
+revision_inventario: "2026-11-28"
+decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
+carga_primaria: 42.90
 estado_revision_W46: A_B_aplicadas_revision_local
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
-carga_primaria_subtotal_conocido: 36.30
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+carga_primaria_subtotal_conocido: 42.90
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -24,10 +24,61 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas14nov; JapónP3/altaC55"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# V04 — Reglas de acceso y comercio
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**Carga primaria 42,90**. W47: 36,30. Variación: +6,60.
+
+Clasificación estructural de referencia W47: 🔴 CRÍTICA · → Estable. Las tendencias de cada evento se calibran en su ficha.
+
+| Evento | Carga |
+| --- | ---: |
+| [[Evento_E0_2026_10_16_China_Controles_Exportacion_Tecnologica\|Registro tecnológico chino]] | 7,00 |
+| [[Evento_E0_2026_11_19_US_Acceso_Remoto_Computo_Avanzado\|Acceso remoto a cómputo avanzado]] | 12,90 |
+| [[Evento_E1_2026_07_24_US_Tariff_Stack\|Tariff Stack]] | 16,40 |
+| [[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos\|Salvaguarda UE sobre híbridos]] | 6,60 |
+
+## Condiciones propias W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| V04-01 | Imposición de aranceles extraordinarios > 20% en sectores industriales estratégicos en economías líderes. | ACTIVO JURÍDICO | Arancel extraordinario superior al 20% (OBSERVADO)<br>Sector estratégico y economía líder (OBSERVADO)<br>Acto y fecha efectiva anteriores al corte (OBSERVADO)<br>Cobro neto integral por partida, distinto de imposición jurídica (NO VERIFICABLE)<br>La parte dispositiva acredita el umbral jurídico. Las cuotas de híbridos son otra clase de barrera y no se convierten en arancel.<br>[R17](https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/) |
+| V04-02 | Desviación sostenida > 20% del índice de fletes de contenedores en comparación con su media móvil de 90 días. | NO VERIFICABLE | Índice de fletes de contenedores definido (NO VERIFICABLE)<br>Media móvil de noventa días (NO VERIFICABLE)<br>Desviación sostenida superior al 20% (NO VERIFICABLE)<br>No se recupera la serie; flete energético, seguro y tránsito no son índice de contenedores.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| V04-03 | Liquidación de operaciones comerciales sin dólares que superen los $50 B agregados anuales en una red bilateral verificable. | NO VERIFICABLE | Liquidación efectiva de comercio sin dólares (NO VERIFICABLE)<br>Red bilateral identificable (NO VERIFICABLE)<br>Más de 50.000 millones USD equivalentes anuales (NO VERIFICABLE)<br>Conversión monetaria y periodo homogéneos (NO VERIFICABLE)<br>CIPS agregado no separa comercio bilateral; planes DLT no entregan liquidaciones. No se convierte volumen de pagos total en comercio elegible.<br>[R24](https://www.cips.com.cn/kjjqgsyyingw/cipsfw/) · [R22](https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) |
+| V04-04 | Incremento > 30% interanual en la IED industrial hacia jurisdicciones puente (friend-shoring). | NO VERIFICABLE | Flujo de IED industrial hacia jurisdicción puente (NO VERIFICABLE)<br>Aumento interanual superior al 30% (NO VERIFICABLE)<br>País, periodo y perímetro industrial definidos (NO VERIFICABLE)<br>Comercio de bienes no es IED; no se recupera serie de flujo industrial y no se sustituye por stock o anuncio.<br>[R21](https://www.census.gov/econ/indicators/current/index.html) |
+
+## Observatorio W48
+
+[[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos|C34]] imputa 6,60 en V04. C27 registra la prórroga delimitada y C6 vuelve a observación comercial con vínculo V06. [MOFCOM 59/2026](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html) · [Consejo UE](https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/pdf/).
+
+| Seguimiento | Prueba pendiente | Destino aplicado |
+| --- | --- | --- |
+| C34 · Híbridos UE | Cuota a acceso y producción. Medir uso por origen, precios y volúmenes | Alta E0 en V04. Seguimiento secundario V05. |
+| C27 · Minerales críticos | Licencia y exportaciones por mineral. Faltan entregas atribuibles y decisión al término de la prórroga | Observatorio V04 y hito del 27 de enero incorporado al radar. Sin alta |
+| C6 · Restricciones europeas sobre entidades rusas | Autorizaciones y comercio de productos afectados. Verificar actos, aplicación y flujos | Registrar instrumento en observación comercial y enlazar antecedente geopolítico. Aplazar ficha autónoma |
+| C60/C59 · Trilateral y Consejo Comercial | Acuerdo operativo a entrega o cambio de flujo. Requiere un acto ejecutado | Conservar C60 en observatorio y C59 integrado en C1 |
+| C32/C52/C54 · Señales marítimas, tasas y exclusiones | Navegación, seguro o coste comercial. Cuantificar cada efecto en la unidad que corresponda | C32 dentro de riesgo marítimo. C52/C54 en Tariff según instrumento y efecto |
+| C42/C43/C44/C45/C50/C51 · Licencias e instrumentos comerciales | Expediente, autorización, producto, país y entrega | Observatorio comercial y revisión cuando se recupere la prueba específica |
+
+## Procedimientos comerciales en el radar
+
+Se siguen dentro de Tariff Stack dos expedientes anunciados el 25-nov, capacidad industrial y azúcar/aeronaves de Brasil. Cada trámite tiene su fecha en el [[Radar_Eventos_2026_11|Radar W48]]. El efecto se evaluará por acto final, partida y arancel neto. [USTR, capacidad industrial](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural) · [USTR, Brasil](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable).
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # V04 — Reglas de acceso y comercio
 

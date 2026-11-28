@@ -3,16 +3,16 @@ tipo: tesis_estructural
 id: TESIS_03
 estado: vigente
 soporte: moderado
-ultima_actualizacion: "2026-11-22"
-corte_factual_actual: "2026-11-21 18:11:49 Europe/Madrid"
-corte_factual_previo: "2026-11-14 21:49:38 Europe/Madrid"
-alcance_actualizacion: "Revisión interpretativa TASK391 aprobada; formulación, pruebas y soporte por afirmación actualizados; mismo corte W47"
+ultima_actualizacion: "2026-11-28"
+corte_factual_actual: "2026-11-28T18:47:15+01:00"
+corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_05_Transformacion_industrial_y_demografia]]"
-revision_interpretativa: "Luis el 22 de noviembre — Perfecto. Adelante con todo; seis revisiones aprobadas TASK391"
-soporte_alcance: "Contexto residencial y distributivo; contribución fiscal y causalidad conjunta en validación"
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+revision_interpretativa: "W48 aprobada por Luis Garvía."
+soporte_alcance: "Contexto residencial, distributivo y territorial. Atribución fiscal e intergeneracional por hogar en validación."
+revision_inventario: "2026-11-28"
+decision_inventario: "W48: alta C34 y continuidad de las 13 fichas previas."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
 revision_soporte_W47: "Conservado por alcance: apoyo y contrapesos expuestos, no conteo de noticias o carga"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
@@ -21,13 +21,44 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22_TASK391"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
-decision_revision_tesis: "Luis — Perfecto. Adelante con todo; paquete completo presentado22nov TASK391"
-aplicacion_revision_tesis: "2026-11-22T14:48:45+01:00"
-estado_revision_tesis: "aplicada_publicacion_autorizada"
+decision_revision_tesis: "Aprobada por Luis Garvía para W48."
+aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
+estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# TESIS_03: Renta disponible, vivienda y presión intergeneracional
+
+> Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
+
+**Moderado · Vigente.** Contexto residencial, distributivo y territorial. Atribución fiscal e intergeneracional por hogar en validación.
+
+## 1. Definición vigente
+
+La capacidad de prosperar se observa en renta disponible real después del coste de vivienda y en el ahorro de hogares comparables. La productividad es un mecanismo compensador cuando sus ganancias llegan a esos hogares.
+
+## Contraste factual W48
+
+**Evidencia y contrapeso.** El INE publica en noviembre datos salariales de **2025**. Extremadura registra un salario bruto medio mensual de 2.154,8 €, frente a 2.497,2 € en España, un 13,7 % inferior. El dato incluye la composición de jornadas. Para inferir valor generado por hora o renta disponible hacen falta horas, sectores, impuestos, transferencias y precios. La nómina ordinaria y la paga extraordinaria de noviembre son flujos mensuales distintos. La brecha contributiva anual exige cuentas comparables, transferencias explícitas e ingresos por cotización. La referencia residencial de W47 sigue siendo un antecedente fechado. [INE, salarios EPA 2025](https://www.ine.es/dyngs/Prensa/dsEPA2025.htm) · [Seguridad Social, nómina de noviembre](https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026).
+
+## Prueba operativa W48
+
+Medir renta real mediana, esfuerzo residencial y ahorro por edad, tenencia y territorio. Contrastar cotizaciones, impuestos, transferencias y servicios en ese mismo perímetro. La propuesta de descentralizar tareas de valor mediante IA se puede contrastar con datos de empresas y hogares. Observar en pymes comparables ingresos por hora, coste total por tarea, salarios y retención de talento, antes y después de la adopción. Si solo mejora el margen empresarial, habrá avance productivo y seguirá por demostrar el efecto sobre la renta de los hogares. La presión intergeneracional requiere identificar quién financia y quién recibe, además de cuánto se gasta.
+
+## Criterios de validación o refutación
+
+| Mecanismo | Refuerza | Debilita o delimita |
+|---|---|---|
+| Presión sobre hogares expuestos | Deterioro persistente de renta disponible, esfuerzo residencial, ahorro o movilidad en cohortes comparables | Mejora sostenida de salarios/productividad y menor esfuerzo de vivienda |
+| Presión intergeneracional | Mayor necesidad de financiación tributaria con desplazamiento documentado de inversión o renta | Equilibrio contributivo sostenible o inversión preservada; cambios demográficos compensatorios |
+| Compensación productiva | Productividad realizada que mejora salarios, renta o capacidad fiscal | Bajo uso, ausencia de ganancias o ganancias que no llegan a los grupos expuestos |
+
+---
+
+## Historial de cortes previos
 
 # TESIS_03: Renta disponible, vivienda y presión intergeneracional
 

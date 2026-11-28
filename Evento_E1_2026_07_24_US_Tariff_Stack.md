@@ -7,8 +7,8 @@ vector: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
 moc: "[[MOC_Geopolitica]]"
 tags: [comercio, aranceles, section-301, section-338, estados-unidos, canada, brasil]
 tipo: evento
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 aliases: [Evento_E0_2026_07_24_US_Tariff_Stack]
 estado: E1
 calibracion: aplicada
@@ -17,30 +17,65 @@ peso_estructural: 4.10
 factor_tendencia: 1
 tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E1/P4/peso4.1/→/V04"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
 carga_primaria: 16.40
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# Tariff Stack
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E1 · V04 · P4 · peso 4,10 · → (factor 1) · carga 16,40.** W47: 16,40. Variación: 0,00.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,10 → 4,10. Matriz A/T/S/D: 5/4/3/4. Remisiones y cambios de partidas confirman que el coste neto varía por sector. Las cuotas europeas de híbridos merecen evaluación propia por su mecanismo y fecha. [R17](https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/) · [R16](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) · [F2:S20](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2564/IP_26_2564_EN.pdf).
+
+Mantener E1. Conservar el mecanismo arancelario, su cobertura y sus remisiones. Las cuotas de híbridos disponen de instrumento y calendario separados.
+
+C52 y C54 permanecen bajo este seguimiento según instrumento y efecto. USTR anunció el 25-nov dos expedientes de seguimiento. Las 14 investigaciones de capacidad industrial tienen cierre de comentarios el 5-ene e inicio de audiencias el 25-ene. La modificación propuesta sobre azúcar y aeronaves de Brasil tiene cierre de comentarios el 30-dic y audiencia el 14-ene. Verificar acto final, fecha efectiva, arancel neto y exenciones por partida. [USTR, capacidad industrial](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural) · [USTR, Brasil](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable). [[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos|C34]] sigue el contingente europeo en ficha propia.
+
+## Condiciones del evento al corte W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| T-A | Aplicación material50%vehículos/alcohol/lácteosCanadá, sin neutralización. | PARCIAL | Parte dispositiva con arancel del 50% (OBSERVADO)<br>Productos canadienses incluidos y excluidos (PARCIAL)<br>Cobro material de vehículos, alcohol y lácteos del perímetro exigido (NO VERIFICABLE)<br>Ausencia de neutralización/remisiones (NO VERIFICABLE)<br>Hay instrumento jurídico y modificaciones; no se auditó cada anexo, entrada y remisión para completar aplicación material neta.<br>[R17](https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/) · [R16](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
+| T-B | Contramedidas vinculantesCanadá/Brasil/UE>10.000M$comercioanual. | PARCIAL; ACTIVACIÓN HISTÓRICA CONSERVADA | Contramedidas de Canadá documentadas por resumen oficial (PARCIAL)<br>Actos vinculantes consolidados del perímetro (NO VERIFICABLE)<br>Comercio anual superior a 10.000 millones USD en moneda conciliada (NO VERIFICABLE)<br>Efecto de remisiones y cambios de cobertura (NO VERIFICABLE)<br>El resumen utiliza 27.600 millones CAD, con actualización exacta no confirmada. No equivale a USD ni recaudación. La E1 y su procedencia histórica no se revocan por esta revalidación parcial.<br>[R15](https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html) · [R16](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
+| T-C | Dos fabricantes afectados cuantifican>5%costeunitario/margenbruto/producción o relocalización física atribuible. | NO VERIFICABLE | Un fabricante con efectos y mitigación declarados (PARCIAL)<br>Segundo fabricante comparable (NO VERIFICABLE)<br>Más del 5% en coste unitario/margen bruto/producción o relocalización física (NO VERIFICABLE)<br>Atribución causal a aranceles (NO VERIFICABLE)<br>Lectura dirigida Ford: mezcla de reembolsos y otros factores productivos; no basta impacto en dólares ni dos anuncios genéricos. Falta la pareja y métrica del trigger.<br>[R25](https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm) |
+| T-D | Importaciones de sectores cubiertos−15%YoYdurante2meses consecutivos,Census/BEA. | NO VERIFICABLE | Datos adelantados oficiales de octubre disponibles (OBSERVADO)<br>Sectores cubiertos y comparación interanual homogénea (NO VERIFICABLE)<br>Caída de al menos 15% en cada uno de dos meses consecutivos (NO VERIFICABLE)<br>Se añade el adelanto de octubre; el calendario del informe completo de diciembre no equivale a ausencia de datos adelantados. El agregado no resuelve la condición sectorial.<br>[R21](https://www.census.gov/econ/indicators/current/index.html) |
+| T-E | Fuenteoficial atribuye≥0,3ppdeinflaciónYoYbienesbásicos a nuevos aranceles en2publicaciones. | NO VERIFICABLE | Fuente oficial con atribución causal a nuevos aranceles (NO VERIFICABLE)<br>Al menos 0,3 puntos de inflación interanual de bienes básicos (NO VERIFICABLE)<br>Dos publicaciones compatibles (NO VERIFICABLE)<br>No se recuperan dos descomposiciones oficiales causales. Inflación observada o un cálculo privado no satisfacen el requisito de atribución.<br>H47:S54 |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # Tariff Stack
 

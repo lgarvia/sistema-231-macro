@@ -4,8 +4,8 @@ fecha: 2026-09-26
 tipo: evento
 estado: E0
 vector: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 origen_alta: "C13 — autorización Luis 27 septiembre, TASK_148"
 calibracion: aplicada
 presion_numerica: 3
@@ -14,30 +14,57 @@ factor_tendencia: 1
 tags: [gas, europa, energia, almacenamiento, invierno]
 tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E0/P3/peso4.4/→/V02"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
 carga_primaria: 12.00
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# Gas europeo / invierno
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E0 · V02 · P3 · peso 4,00 · → (factor 1) · carga 12,00.** W47: 12,00. Variación: 0,00.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,00 → 4,00. Matriz A/T/S/D: 4/4/4/4. Menos almacenamiento alemán deja menos colchón y el regulador indica disponibilidad de gas. Rutas, LNG y almacenamiento siguen ofreciendo sustitución parcial. Se evita cargar aquí por segunda vez el riesgo de Ormuz. F2:S33.
+
+Mantener E0. Inventario alemán a la baja con disponibilidad indicada por el regulador. Comprobar flujos, precios y restricciones por país antes de extrapolar a Europa.
+
+## Seguimiento cualitativo W48
+
+Vigilancia estacional, sin escasez europea consumada por inferencia. Almacenamiento: menor en Alemania. Flujos/clima: valoración regulatoria de disponibilidad. Restricción industrial/racionamiento: no acreditados en toda Europa. Salida: falta alivio persistente y cobertura territorial. F2:S33.
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # Gas europeo / invierno
 

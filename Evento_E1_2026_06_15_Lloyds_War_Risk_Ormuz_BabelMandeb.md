@@ -7,39 +7,73 @@ vector: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
 moc: "[[MOC_Geopolitica]]"
 tags: [logística, fletes, guerra, ormuz, suez]
 tipo: evento
-ultima_revision: "2026-11-22"
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_revision: "2026-11-28"
+corte_factual: "2026-11-28T18:47:15+01:00"
 estado: E1
 calibracion: aplicada
 presion_numerica: 4
-peso_estructural: 4.60
-fecha_decision_peso: "2026-11-22"
-decision_peso: "Luis — Perfecto. Adelante con todo; tabla A W47 aprobada TASK390"
+peso_estructural: 4.80
+fecha_decision_peso: "2026-11-28"
+decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
 revision_semanal_pendiente: false
 factor_tendencia: 1
 tendencia_calibrada: "→"
-decision_aplicada: "Luis22nov TASK390 — A e inventario aprobados; calibración C23 aprobada después mediante Si; aplicación W47 local completa"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-22"
+revision_inventario: "2026-11-28"
 decision_calibracion_B: "Luis — paquete recomendado B14nov; E1/P4/peso4.6/→/V02"
 aplicacion_B: "2026-11-14T23:44:46+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
-carga_primaria: 18.40
+procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
+carga_primaria: 19.20
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
+estado_revision_W48: "completa_publicacion_autorizada"
+decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 ---
+
+# Riesgo marítimo
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**E1 · V02 · P4 · peso 4,80 · → (factor 1) · carga 19,20.** W47: 18,40. Variación: +0,80.
+
+## Decisión y evidencia W48
+
+Peso W47 → W48: 4,60 → 4,80. Matriz A/T/S/D: 5/5/4/4 → 5/5/4/5. El ajuste al riesgo de Ormuz ya condiciona inversiones en rutas de exportación alternativas cuyo despliegue lleva años. [R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf).
+
+Mantener E1. JMIC documenta continuidad con cobertura parcial. Sostener P4 y exigir primas, flujos y duración comparables para recalibrar. El peso 4,80 ya recoge persistencia.
+
+C32 permanece integrado en el canal marítimo. Contrastar primas, navegación y duración con periodos y rutas compatibles.
+
+## Condiciones del evento al corte W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| M-A | Dos brokers independientes/circularLMA prima≥1,5%casco mismo corredor, o retirada/denegación≥48h. | NO VERIFICABLE | Dos brokers independientes o circular LMA (NO VERIFICABLE)<br>Prima de al menos 1,5% del casco en el mismo corredor (NO VERIFICABLE)<br>Alternativamente, retirada/denegación durante al menos 48 horas (NO VERIFICABLE)<br>Incidentes no son cotizaciones. La página LMA carece de fecha exacta para el bloque y no acredita precio/duración; no se usa para afirmar cobertura universal disponible al corte.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) · [R14](https://lmalloyds.com/specialist_area/marine/) |
+| M-B | Ataque y hundimiento/daño estructural críticoVLCC oLNG enOrmuz/Bab. | PARCIAL | Ataques registrados (OBSERVADO)<br>Estrecho de Ormuz (OBSERVADO)<br>Población VLCC o LNG (NO VERIFICABLE)<br>Hundimiento o daño estructural crítico (NO VERIFICABLE)<br>Los incidentes del 22 y 25 añaden evidencia fechada; tanque genérico y daño desconocido no completan clase y gravedad exigidas.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| M-C | Declaración oficial de saturación de puertos africanos que impide bunkering desviado. | NO VERIFICABLE | Declaración oficial de saturación (NO VERIFICABLE)<br>Puerto africano de ruta desviada (NO VERIFICABLE)<br>Imposibilidad de bunkering causada por saturación (NO VERIFICABLE)<br>Congestión en fondeaderos del Golfo no cumple geografía ni bloqueo de bunkering en África.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| M-D | Cierre parcialOrmuz paraliza>5Mb/d del suministro delGolfo durante>48h. | NO VERIFICABLE | Restricciones de tránsito en Ormuz (PARCIAL)<br>Paralización de más de cinco millones de barriles diarios del Golfo (NO VERIFICABLE)<br>Duración superior a 48 horas del suministro paralizado (NO VERIFICABLE)<br>Causalidad por cierre parcial (NO VERIFICABLE)<br>Las cifras de tráfico y restricciones no cuantifican barriles de suministro detenidos por cierre durante el plazo exigido.<br>[R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # Riesgo marítimo
 

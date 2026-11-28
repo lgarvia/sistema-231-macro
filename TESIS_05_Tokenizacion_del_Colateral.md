@@ -3,16 +3,16 @@ tipo: tesis_estructural
 id: TESIS_05
 estado: en_validacion
 soporte: moderado
-ultima_actualizacion: "2026-11-22"
-corte_factual_actual: "2026-11-21 18:11:49 Europe/Madrid"
-corte_factual_previo: "2026-11-14 21:49:38 Europe/Madrid"
-alcance_actualizacion: "Revisión interpretativa TASK391 aprobada; formulación, pruebas y soporte por afirmación actualizados; mismo corte W47"
+ultima_actualizacion: "2026-11-28"
+corte_factual_actual: "2026-11-28T18:47:15+01:00"
+corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_01_Arquitectura_monetaria_global]]"
-revision_interpretativa: "Luis el 22 de noviembre — Perfecto. Adelante con todo; seis revisiones aprobadas TASK391"
-soporte_alcance: "Avance jurídico e infraestructural; uso recurrente y beneficio económico en validación"
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+revision_interpretativa: "W48 aprobada por Luis Garvía."
+soporte_alcance: "Elegibilidad DLT decidida y condicionada. Uso recurrente, ahorro y demanda neta en validación."
+revision_inventario: "2026-11-28"
+decision_inventario: "W48: alta C34 y continuidad de las 13 fichas previas."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 decision_inventario_W47: "Luis22nov TASK390; altaC23 observación y C60 integrado; sin cierres"
 revision_soporte_W47: "Conservado por alcance: apoyo y contrapesos expuestos, no conteo de noticias o carga"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
@@ -21,13 +21,46 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22_TASK391"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
-decision_revision_tesis: "Luis — Perfecto. Adelante con todo; paquete completo presentado22nov TASK391"
-aplicacion_revision_tesis: "2026-11-22T14:48:45+01:00"
-estado_revision_tesis: "aplicada_publicacion_autorizada"
+decision_revision_tesis: "Aprobada por Luis Garvía para W48."
+aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
+estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# TESIS_05: Tokenización, liquidación y movilidad del colateral
+
+> Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
+
+**Moderado · En validación.** Elegibilidad DLT decidida y condicionada. Uso recurrente, ahorro y demanda neta en validación.
+
+## 1. Definición vigente
+
+La elegibilidad de una clase de activos amplía las posibilidades de movilización. El resultado económico se medirá en uso repetido, condiciones de garantía y coste neto. La emisión, la liquidación y la movilización tienen requisitos y resultados propios.
+
+## Contraste factual W48
+
+**Evidencia y contrapeso.** El Consejo de Gobierno del BCE aprobó ampliar la admisibilidad a activos negociables emitidos en plataformas autorizadas bajo el régimen piloto DLT, sujetos a requisitos del Eurosistema y liquidación a través de T2S. Los detalles están previstos para primavera de 2027 y la aplicación para junio de 2027. La publicación de decisiones del 27 recoge, además, la participación en la fase II de Agorá. Esa participación tiene su propio mandato experimental. El avance observado se concentra en elegibilidad e integración entre infraestructuras. [BCE, ampliación de colateral](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html) · [BCE, decisiones de noviembre](https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html).
+
+## Prueba operativa W48
+
+Seguir cuatro pasos. Requisitos publicados → activo y operador admitidos → primera movilización y recurrencia → comparación económica. Para activo, riesgo, vencimiento y moneda comparables, medir volumen movilizado, recorte de valoración, tiempo, fallos y coste de custodia, integración y cumplimiento. El efecto sobre la demanda neta exige además origen de fondos y sustitución de tenedores. El anuncio justifica conservar C58 en observación. Los criterios de alta vigentes se conservan. Junio queda fuera del horizonte ordinario del radar semanal.
+
+## Criterios de validación o refutación
+
+| Afirmación | Refuerza | Debilita o delimita |
+|---|---|---|
+| Mejora operativa | Liquidación recurrente con reducción verificable de costes/plazos y garantías reconocidas | Pilotos sin uso recurrente, costes de integración elevados o inadmisibilidad |
+| Efecto monetario | Demanda neta adicional acreditada junto con reservas, procedencia de fondos y convertibilidad | Sustitución completa de otros compradores o traslado que reduce financiación bancaria |
+| Resiliencia | Reembolso, custodia y liquidez del subyacente verificados bajo condiciones exigentes | Pérdida de paridad, bloqueo jurídico o liquidez insuficiente |
+
+**Puertas previas a abrir un evento:** norma final con efecto material; o tres observaciones mensuales comparables de demanda neta no explicada por sustitución completa; o infraestructura supervisada con uso sostenido de bonos públicos tokenizados en DvP o como garantía; o evidencia oficial de migración de depósitos atribuible. Requieren delimitación del hecho, mecanismo y calibración humana, sin alta automática.
+
+---
+
+## Historial de cortes previos
 
 # TESIS_05: Tokenización, liquidación y movilidad del colateral
 

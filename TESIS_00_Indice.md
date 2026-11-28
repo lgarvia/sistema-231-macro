@@ -1,3 +1,30 @@
+# Tesis estructurales · revisión W48
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+Las seis formulaciones de W48 están aprobadas y aplicadas. Los grados de soporte se conservan y cada ficha actualiza su formulación, contraste y prueba operativa.
+
+| Tesis | Soporte W48 | Estado | Alcance vigente | Prueba siguiente |
+| --- | --- | --- | --- | --- |
+| [[TESIS_01_Dominancia_Fiscal]] | Moderado | Vigente | Restricción fiscal y ejecución presupuestaria. Dominancia monetaria condicionada a una reacción atribuible. | Coste, financiación y ejecución presupuestaria. Reacción monetaria atribuible. |
+| [[TESIS_02_Frictionless_Stabilization]] | Moderado-alto | Vigente | Coerción selectiva documentada. Estabilización material por sector y coordinación de mercados en validación. | Acto, licencias, cuota utilizada y entregas por instrumento, origen y periodo. |
+| [[TESIS_03_Captura_de_Renta]] | Moderado | Vigente | Contexto residencial, distributivo y territorial. Atribución fiscal e intergeneracional por hogar en validación. | Renta real, vivienda y ahorro por hogar. Productividad y distribución de las ganancias. |
+| [[TESIS_04_Multipolaridad_Logistica]] | Moderado-alto | Vigente | Vulnerabilidad y coste de continuidad. Reasignación de flujos persistente en validación. | Entrega, prima y coste por corredor. Cuota trasladada a alternativas. |
+| [[TESIS_05_Tokenizacion_del_Colateral]] | Moderado | En validación | Elegibilidad DLT decidida y condicionada. Uso recurrente, ahorro y demanda neta en validación. | Requisitos, primera movilización, recurrencia y coste total comparable. |
+| [[TESIS_06_IA_como_silicio_y_energia]] | Alto (dependencia física) | Vigente | Alto para dependencia física. Interdependencia financiera concreta con soporte moderado. Cuello marginal y retorno por validar. | Capacidad y entregas, cobros y garantías, utilización y reposición por contraparte. |
+
+## Estado del sistema al precierre W48
+
+14 eventos activos (11 E0 y 3 E1), los 14 calibrados. Carga primaria de 168,92.
+
+El [[Radar_Eventos_2026_11|Radar W48]] recoge 49 hitos abiertos, seis observatorios y 76 resoluciones acumuladas. Horizonte inclusivo del 28-nov-2026 al 27-ene-2027.
+
+[[ACTUALIZACION_SEMANAL_231_2026_11_29|Informe W48]] · [[VECTOR_00_Indice|Inventario y vectores]] · [[ACTUALIZACION_SEMANAL_231_2026_11_22|precierre W47 archivado]].
+
+---
+
+## Historial de cortes anteriores
+
 # Tesis estructurales — W47
 
 > Precierre W47 · nominal 22-nov-2026 · corte factual 2026-11-21 18:11:49 Europe/Madrid. Aplicación local 2026-11-22T00:33:37+01:00; TASK390. A y selección de inventario aprobadas por Luis: «Perfecto. Adelante con todo». C23: alta y calibración aprobadas por Luis22nov («Si»); P3/peso4,30/→factor1, carga12,90. Aplicación final 2026-11-22T00:41:56+01:00. No incorpora hechos posteriores al corte. Publicación autorizada por Luis22nov («Perfecto. Publica»); recepción remota verificada por separado.

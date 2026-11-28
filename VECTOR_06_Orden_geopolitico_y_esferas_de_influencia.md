@@ -2,17 +2,17 @@
 presion: "🟡 MODERADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-21 18:11:49 Europe/Madrid"
-ultima_revision: "2026-11-22"
+corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-11-28"
 triggers_activos: 0
 triggers_parciales: 0
-alcance_contadores: "W47: 25 condiciones íntegras; estados de tabla. Actividad jurídica separada de ejecución y de condiciones de evento."
-revision_inventario: "2026-11-22"
-decision_inventario: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
-cierre_operativo: "2026-11-22T00:41:56+01:00"
+alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
+revision_inventario: "2026-11-28"
+decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+cierre_operativo: "2026-11-28T22:36:13+01:00"
 carga_primaria: 7.20
 estado_revision_W46: A_B_aplicadas_revision_local
-aplicacion_pesos: "2026-11-22T00:33:37+01:00"
+aplicacion_pesos: "2026-11-28T20:37:29+01:00"
 carga_primaria_subtotal_conocido: 7.20
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
@@ -23,10 +23,51 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas14nov; JapónP3/altaC55"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_2026_11_22"
-fecha_autorizacion_publicacion: "2026-11-22T00:58:27+01:00"
+alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
+publicacion: "autorizada_por_Luis_W48"
+fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
+publicacion_W47: "autorizada_por_Luis_2026_11_22"
+fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
+estado_revision_W48: "completa_publicacion_autorizada"
 ---
+
+# V06 — Interlocución y ejecución soberana
+
+> Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
+
+**Carga primaria 7,20**. W47: 7,20. Variación: 0,00.
+
+Clasificación estructural de referencia W47: 🟡 MODERADA · → Estable. Las tendencias de cada evento se calibran en su ficha.
+
+| Evento | Carga |
+| --- | ---: |
+| [[Evento_E0_2026_09_19_Visita_Xi_EEUU\|EE. UU.–China / ejecución]] | 7,20 |
+
+## Condiciones propias W48
+
+| ID | Condición canónica | Estado W48 | Cláusulas, alcance y fuentes |
+| --- | --- | --- | --- |
+| V06-01 | Volumen de liquidaciones comerciales no denominadas en la divisa hegemónica transaccionadas en plataformas alternativas superando los $100 B mensuales sostenidos. | NO VERIFICABLE | Liquidación comercial fuera de divisa hegemónica (NO VERIFICABLE)<br>Plataforma alternativa identificada (NO VERIFICABLE)<br>Más de 100.000 millones USD equivalentes mensuales sostenidos (NO VERIFICABLE)<br>Separación de pagos financieros y doble contabilización (NO VERIFICABLE)<br>Agregados CIPS y participación en Agorá no acreditan comercio elegible mensual sostenido.<br>[R24](https://www.cips.com.cn/kjjqgsyyingw/cipsfw/) · [R22](https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) |
+| V06-02 | Aumento del presupuesto de defensa en economías de primer nivel > 15% interanual durante dos presupuestos consecutivos. | NO VERIFICABLE | Economía de primer nivel y universo explícitos (NO VERIFICABLE)<br>Presupuestos aprobados homogéneos (NO VERIFICABLE)<br>Más del 15% interanual en dos presupuestos consecutivos (NO VERIFICABLE)<br>Declaración de seguridad y lista de entidades no son dos presupuestos; no se recuperó la pareja compatible. Universo ambiguo no se fija después para fabricar activación.<br>[F2:S28](https://www.fmprc.gov.cn/eng./xw/zyxw/202611/t20261119_12063224.html) · [F2:S22](https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/pdf/) |
+| V06-03 | Adjudicación de concesión o uso militar de una base dual soberana en zonas de estrechos militares estratégicos. | NO VERIFICABLE | Adjudicación de concesión o uso militar (NO VERIFICABLE)<br>Base dual soberana (NO VERIFICABLE)<br>Zona de estrecho estratégico (NO VERIFICABLE)<br>Acto y vigencia acreditados (NO VERIFICABLE)<br>Patrulla, ataque o declaración de cooperación no equivalen a concesión formal de una base dual soberana.<br>[F2:S27](https://www.fmprc.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html) · [F2:S28](https://www.fmprc.gov.cn/eng./xw/zyxw/202611/t20261119_12063224.html) · [R13](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf) |
+| V06-04 | Congelación o incautación judicial y ejecutiva formal de activos de bancos centrales extranjeros que superen los $50 B en un solo decreto de sanción. | NO VERIFICABLE | Decreto individual de congelación o incautación formal (NO VERIFICABLE)<br>Activos de banco central extranjero (NO VERIFICABLE)<br>Importe superior a 50.000 millones USD (NO VERIFICABLE)<br>Acto judicial/ejecutivo compatible (NO VERIFICABLE)<br>La nueva lista de entidades no contiene la incautación de reservas exigida; tampoco se suman sanciones heterogéneas para alcanzar el umbral.<br>[F2:S22](https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/pdf/) |
+
+## Observatorio W48
+
+C60 continúa en observación hasta acto ejecutado. C59 permanece integrado en [[Evento_E0_2026_09_19_Visita_Xi_EEUU|C1]]. USTR informó el 25-nov que esa semana se celebró en Pekín la primera reunión del grupo agrícola copresidida por USTR y MOFCOM. Se acredita la reunión, con actos de aplicación, licencias y flujos aún por verificar. El diálogo específico sobre IA conserva su propia ventana. [USTR, 25-nov](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade). C6 se sigue por su instrumento en V04. [Consejo UE](https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/pdf/).
+
+| Seguimiento | Prueba pendiente | Destino aplicado |
+| --- | --- | --- |
+| C6 · Restricciones europeas sobre entidades rusas | Autorizaciones y comercio de productos afectados. Verificar actos, aplicación y flujos | Registrar instrumento en observación comercial y enlazar antecedente geopolítico. Aplazar ficha autónoma |
+| C60/C59 · Trilateral y Consejo Comercial | Acuerdo operativo a entrega o cambio de flujo. Requiere un acto ejecutado | Conservar C60 en observatorio y C59 integrado en C1 |
+| C11/C15/C16/C19 · Riesgos autónomos aplazados | Pérdida crediticia, interrupción o acto soberano según el caso | Aplazar. Recuperables con prueba propia. Evitar duplicar Ormuz |
+
+---
+
+## Historial hasta W47
+
+> Las notas siguientes corresponden a cortes anteriores. Los parámetros vigentes están en el bloque W48.
 
 # V06 — Interlocución y ejecución soberana
 
