@@ -3,9 +3,9 @@ tipo: tesis_estructural
 id: TESIS_03
 estado: vigente
 soporte: moderado
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_05_Transformacion_industrial_y_demografia]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,13 +21,14 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_03: Renta disponible, vivienda y presión intergeneracional
@@ -39,6 +40,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 La capacidad de prosperar se observa en renta disponible real después del coste de vivienda y en el ahorro de hogares comparables. La productividad es un mecanismo compensador cuando sus ganancias llegan a esos hogares.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** El contexto residencial sigue tensionado. Precios +11,9% y ejecuciones iniciadas sobre vivienda habitual +15,8% interanual en T3, con universos diferentes. En el mismo trimestre, BBVA–Ivie estima VAB +2,8% y PTF +0,5% interanual. La afiliación en construcción crece y todavía falta medir cuánto empleo y capacidad industrial llegan a vivienda terminada. [INE, IPV](https://www.ine.es/dyngs/Prensa/es/IPV3T26.htm) · [INE, ejecuciones](https://www.ine.es/dyngs/Prensa/EH3T26.htm) · [BBVA–Ivie](https://www.fbbva.es/noticias/rastreador-productividad-tercer-trimestre-2026/)
+
+**Formulación.** Mantener la renta real después de vivienda y el ahorro mediano como pruebas distributivas. Añadir a la prueba operativa la secuencia licencias, obra y entregas para valorar si la oferta industrializada compensa la presión de precios por territorio.
+
+**Prueba siguiente.** Medir hogares comparables por edad y tenencia, renta real, esfuerzo residencial y ahorro. Si el esfuerzo cae donde aumentan las entregas y la renta real mejora, se debilita la hipótesis de deterioro residencial persistente en ese perímetro. Las cuentas intergeneracionales requieren cotización, impuestos y transferencias con la misma población.
 
 ## Contraste factual W48
 

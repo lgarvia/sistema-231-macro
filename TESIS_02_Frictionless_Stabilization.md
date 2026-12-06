@@ -3,9 +3,9 @@ tipo: tesis_estructural
 id: TESIS_02
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,13 +21,14 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_02: Coerción modular y estabilización táctica
@@ -39,6 +40,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 Los acuerdos pueden dar lugar tanto a excepciones como a restricciones delimitadas. La estabilización se confirma por la continuidad material de flujos comparables. La coordinación documentada de una medida comercial tiene el alcance de ese instrumento.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** La salvaguarda europea sobre determinados híbridos entró en vigor el 1-dic. El diálogo de IA EE. UU.–China seguía sin segunda reunión acreditada al corte. El registro previo chino mantiene su sensor en V04 y los procedimientos estadounidenses se siguen según su instrumento. La entrada en vigor ofrece una base para observar aplicación. La continuidad de los flujos exige datos de uso. [Reglamento de híbridos](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81826) · [MOFCOM, diálogo sobre IA](https://www.mofcom.gov.cn/syxwfb/art/2026/art_d9ea01824fc44fd8a29f7dc3f8ca9c72.html) · [MOFCOM, anuncio 48](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html)
+
+**Formulación.** Una empresa puede afrontar a la vez cuotas, aranceles, requisitos de acceso y fricción logística. Cada efecto se atribuye al instrumento y mecanismo que lo produce.
+
+**Prueba siguiente.** Cruzar por código, origen y periodo uso de contingentes, licencias, cobros y entregas. Comparar un origen o producto con exposición distinta. La preservación de flujos en un solo instrumento acota el alcance de la estabilización acreditada.
 
 ## Contraste factual W48
 

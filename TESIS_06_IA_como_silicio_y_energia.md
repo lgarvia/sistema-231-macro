@@ -4,9 +4,9 @@ id: TESIS_06
 estado: vigente
 soporte: alto
 soporte_alcance: "Alto para dependencia física. Interdependencia financiera concreta con soporte moderado. Cuello marginal y retorno por validar."
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,14 +21,15 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 soporte_por_componente: {"dependencia_fisica": "alto", "interdependencia_financiera_concreta": "moderado", "restriccion_marginal": "en_validacion_por_proyecto", "rentabilidad_productividad": "en_validacion_por_operador_y_tarea"}
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_06: IA: capacidad física, financiación y conversión en valor
@@ -40,6 +41,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 La rentabilidad de un despliegue depende de poner en servicio capacidad utilizable, cobrar por su uso y financiar reposición y obligaciones. El cuello físico y la dependencia financiera se localizan por proyecto y contraparte. La utilidad tecnológica y el retorno del proveedor, del operador y del cliente se miden por separado.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** Stanton acredita una orden sobre disponibilidad y despacho de generación en emergencia. CoWoS conserva sus pruebas de capacidad cualificada, plazos y entregas. El acceso remoto estadounidense tiene su propio perímetro jurídico. El NT 10-Q de NVIDIA acredita una incidencia de gobernanza. El aplazamiento del preentrenamiento anunciado por Anthropic aporta evidencia sobre un calendario de decisión. La transmisión a caja, cobros y garantías de otras empresas sigue en contraste. [DOE, Stanton](https://www.energy.gov/ceser/federal-power-act-section-202c-orlando-utilities-commission-ouc-order-no-202-26-53) · [BIS, regla de acceso remoto](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm) · [SEC, NVIDIA](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) · [Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+
+**Formulación.** El proyecto combina potencia, capacidad cualificada, acceso permitido, ejecución del proveedor, financiación y adopción. El cuello marginal se identifica en el proyecto y momento observados. Las fichas conservan los cinco mecanismos y sus vectores primarios.
+
+**Prueba siguiente.** Por proyecto, identificar qué condición retrasó la puesta en servicio. Por tarea, medir uso efectivo, calidad y coste total. Por financiador, comprobar cobro, exposición contractual y garantías. El soporte alto se mantiene acotado a la dependencia física. La interdependencia financiera concreta conserva soporte moderado.
 
 ## Contraste factual W48
 

@@ -3,9 +3,9 @@ tipo: tesis_estructural
 id: TESIS_04
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,13 +21,14 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_04: Multipolaridad logística
@@ -39,6 +40,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 Un corredor puede seguir prestando servicio con más coste, plazo o capital inmovilizado. La reordenación logística se acredita cuando una alternativa empieza a transportar flujos persistentes, con capacidad efectivamente utilizada y nuevos contratos o derechos de acceso.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** JMIC documenta tránsitos asistidos y el ataque al metanero Glasgow en Ormuz, con gravedad del daño por comprobar. OPEP+ recoge coste y fricción, con flete y seguro en un agregado distinto del porcentaje sobre casco. Las rutas pueden seguir funcionando con apoyos y a un coste mayor. [JMIC 119](https://www.ukmto.org/-/media/ukmto/products/update-119-jmic-advisory-note--03-dec-1.pdf?rev=c780f6bf0261497b9cc6bd3f0ee3730c) · [OPEP+, siete países](https://www.opec.org/pr-detail/623-29-november-2026.html)
+
+**Formulación.** Mantener tres preguntas por separado: cuántos buques y qué carga pasan, cuánto cuesta mantener el servicio y qué parte se reasigna de forma persistente.
+
+**Prueba siguiente.** Por corredor, tonelaje y periodo, cruzar disponibilidad de seguro de guerra, prima adicional sobre casco, flujos de energía y cambios de ruta. Recuperación sostenida de tráfico y cobertura, sin desvíos duraderos, debilitaría la tesis de reordenación persistente.
 
 ## Contraste factual W48
 

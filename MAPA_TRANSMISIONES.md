@@ -1,3 +1,41 @@
+# Mapa de transmisiones · W49
+
+> Aplicación local de A y B. Corte factual 5-dic-2026 22:17:52 Madrid. TASK_486. Tesis ratificadas. Radar W49: 45 abiertos, seis observatorios y 83 resoluciones. [[ACTUALIZACION_SEMANAL_231_2026_12_06|Precierre W49]].
+
+**13 eventos, 10 E0 y 3 E1. Carga primaria 165,80.** Puente W48: 168,92 + 0,16 por peso A − 7,00 por C38 + 3,72 por presión y tendencia de C55.
+
+| Evento | Clase | Primario | P | Peso | Factor | W48 | W49 | Δ |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [[Evento_E0_2026_07_08_Grid_Stress_IA\|Grid IA]] | E0 | V02 | 4 | 4,80 | 1,00 | 19,20 | 19,20 | 0,00 |
+| [[Evento_E0_2026_08_16_Japon_Carry_Trade_y_Liquidez_Septiembre\|Japón / liquidez]] | E0 | V01 | 3 | 4,60 | 1,00 | 13,80 | 13,80 | 0,00 |
+| [[Evento_E0_2026_09_19_Visita_Xi_EEUU\|EE. UU.–China / ejecución]] | E0 | V06 | 2 | 3,60 | 1,00 | 7,20 | 7,20 | 0,00 |
+| [[Evento_E0_2026_09_26_Deuda_Francesa_y_Fragmentacion_Europea\|Deuda francesa]] | E0 | V01 | 3 | 4,30 | 1,00 | 12,90 | 12,90 | 0,00 |
+| [[Evento_E0_2026_09_26_Gas_Europeo_Invierno\|Gas europeo / invierno]] | E0 | V02 | 3 | 4,00 | 1,00 | 12,00 | 12,00 | 0,00 |
+| [[Evento_E0_2026_11_11_NVIDIA_Sucesion_y_Continuidad_Operativa\|NVIDIA / sucesión y continuidad operativa]] | E0 | V03 | 2 | 3,10 | 1,00 | 2,32 | 6,20 | +3,88 |
+| [[Evento_E0_2026_11_19_US_Acceso_Remoto_Computo_Avanzado\|EE. UU. — acceso remoto a cómputo avanzado]] | E0 | V04 | 3 | 4,30 | 1,00 | 12,90 | 12,90 | 0,00 |
+| [[Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos\|Salvaguarda de la UE sobre determinados turismos híbridos]] | E0 | V04 | 2 | 3,30 | 1,00 | 6,60 | 6,60 | 0,00 |
+| [[Evento_E0_2026_11_29_Elecciones_Espana_Gobernabilidad_Fiscal\|España / elecciones y ejecución fiscal]] | E0 | V01 | 2 | 3,50 | 1,00 | 7,00 | 7,00 | 0,00 |
+| [[Evento_E0_2026_CoWoS_Capacity\|CoWoS]] | E0 | V03 | 4 | 4,50 | 1,00 | 18,00 | 18,00 | 0,00 |
+| [[Evento_E1_2026_06_15_Lloyds_War_Risk_Ormuz_BabelMandeb\|Riesgo marítimo]] | E1 | V02 | 4 | 4,80 | 1,00 | 19,20 | 19,20 | 0,00 |
+| [[Evento_E1_2026_07_24_US_Tariff_Stack\|Tariff Stack]] | E1 | V04 | 4 | 4,10 | 1,00 | 16,40 | 16,40 | 0,00 |
+| [[Evento_E1_2026_11_05_Ajuste_Valoraciones_IA_y_Transmision_Financiera\|Ajuste de valoraciones IA y transmisión financiera]] | E1 | V01 | 3 | 4,80 | 1,00 | 14,40 | 14,40 | 0,00 |
+
+| Vector | W48 | W49 | Δ |
+| --- | ---: | ---: | ---: |
+| V01 | 48,10 | 48,10 | 0,00 |
+| V02 | 50,40 | 50,40 | 0,00 |
+| V03 | 20,32 | 24,20 | +3,88 |
+| V04 | 42,90 | 35,90 | −7,00 |
+| V05 | 0,00 | 0,00 | 0,00 |
+| V06 | 7,20 | 7,20 | 0,00 |
+| **Total** | **168,92** | **165,80** | **−3,12** |
+
+**IA.** Grid, CoWoS, acceso remoto, gobernanza NVIDIA y transmisión financiera tienen pruebas propias y cargas en sus vectores. **Comercio.** Híbridos, ejecución bilateral, Ormuz y aranceles interactúan mediante actos, rutas y costes diferenciados.
+
+[[VECTOR_00_Indice|Inventario y cargas]] · [[SALUD_DEL_SISTEMA|Salud]] · [[MAPA_TRANSMISIONES|Transmisiones]] · [[TESIS_00_Indice|Tesis]] · [[Radar_Eventos_2026_11|Radar]]
+
+---
+
 # Mapa de transmisiones · W48
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.

@@ -1,3 +1,22 @@
+# Tesis estructurales · revisión W49
+
+> Corte 5-dic-2026 22:17:52 Madrid · TASK_486 · revisión aprobada por Luis y aplicada en D:.
+
+Se conservan los grados de soporte y se actualizan evidencia y pruebas. Inventario local: 13 eventos, 165,80 de carga.
+
+| Tesis | Soporte y estado | Prueba siguiente |
+| --- | --- | --- |
+| [[TESIS_01_Dominancia_Fiscal]] | Moderado · vigente | Investidura, presupuesto, coste neto y desembolso. Reacción monetaria atribuible. |
+| [[TESIS_02_Frictionless_Stabilization]] | Moderado-alto · vigente | Cuotas, licencias, cobros y entregas comparables por acto, origen y periodo. |
+| [[TESIS_03_Captura_de_Renta]] | Moderado · vigente | Entregas, renta real después de vivienda y ahorro por hogar y territorio. |
+| [[TESIS_04_Multipolaridad_Logistica]] | Moderado-alto · vigente | Prima de casco, cobertura, tránsito comparable y rutas persistentes. |
+| [[TESIS_05_Tokenizacion_del_Colateral]] | Moderado · en validación | Uso recurrente DvP, coste, fallos y demanda neta de colateral. |
+| [[TESIS_06_IA_como_silicio_y_energia]] | Alto para dependencia física · moderado para interdependencia financiera concreta | Cuello marginal por proyecto, adopción por tarea y cobro por contraparte. |
+
+[[VECTOR_00_Indice|Inventario y vectores]] · [[Radar_Eventos_2026_11|Radar]]
+
+---
+
 # Tesis estructurales · revisión W48
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.

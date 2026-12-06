@@ -3,9 +3,9 @@ tipo: tesis_estructural
 id: TESIS_01
 estado: vigente
 soporte: moderado
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,13 +21,14 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_01: Restricción fiscal y dominancia monetaria condicional
@@ -39,6 +40,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 La restricción fiscal se manifiesta en la capacidad de aprobar, financiar y ejecutar un ajuste presupuestario. La dominancia monetaria exige una reacción del banco central atribuible a la protección de la financiación soberana y en conflicto con su objetivo de estabilidad de precios.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** Tras el 29N, la Comisión evaluó preliminarmente el séptimo tramo del PRTR y pidió opinión al Comité Económico y Financiero. Los 141 hitos y objetivos evaluados positivamente mejoran la observabilidad del proceso. El TEC10 bajó de 4,6510% el 30-nov a 4,5680% el 4-dic, un contrapeso en el rendimiento sintético francés. [Comisión, evaluación del PRTR](https://reforms-investments.ec.europa.eu/document/download/67c25484-6513-4a42-88f3-bfa7ce510f16_en?filename=C_2026_8873_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf) · [Banque de France, TEC10](https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-04)
+
+**Formulación.** Mantener la distinción entre capacidad de aprobar, financiar y ejecutar un ajuste, y una decisión monetaria que se pueda atribuir a proteger el acceso a financiación soberana en conflicto con estabilidad de precios.
+
+**Prueba siguiente.** Investidura, instrumento presupuestario, coste neto y desembolso, medidos como hitos distintos. Absorción ordenada de deuda y mejora de financiación bancaria acotarían la hipótesis de estrés. Para dominancia monetaria se requiere decisión, objetivo y alternativa compatible con el mandato.
 
 ## Contraste factual W48
 

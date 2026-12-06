@@ -3,9 +3,9 @@ tipo: tesis_estructural
 id: TESIS_05
 estado: en_validacion
 soporte: moderado
-ultima_actualizacion: "2026-11-28"
-corte_factual_actual: "2026-11-28T18:47:15+01:00"
-corte_factual_previo: "2026-11-21 18:11:49 Europe/Madrid"
+ultima_actualizacion: "2026-12-05"
+corte_factual_actual: "2026-12-05T22:17:52+01:00"
+corte_factual_previo: "2026-11-28T18:47:15+01:00"
 alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
 vector_dominante: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
@@ -21,13 +21,14 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "autorizada_por_Luis_W48"
-fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
+publicacion: "pendiente_W49"
+fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W48_aplicada_publicacion_autorizada"
+estado_revision_tesis: "W49_aplicada_localmente"
 estado_revision_W48: "completa_publicacion_autorizada"
+tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
 ---
 
 # TESIS_05: Tokenización, liquidación y movilidad del colateral
@@ -39,6 +40,14 @@ estado_revision_W48: "completa_publicacion_autorizada"
 ## 1. Definición vigente
 
 La elegibilidad de una clase de activos amplía las posibilidades de movilización. El resultado económico se medirá en uso repetido, condiciones de garantía y coste neto. La emisión, la liquidación y la movilización tienen requisitos y resultados propios.
+
+## Contraste y prueba operativa W49
+
+**Evidencia.** La decisión del BCE sobre elegibilidad condicionada sigue siendo el antecedente acreditado. La revisión de W49 no recuperó uso sostenido, demanda neta atribuible o ahorro medido. Las fechas comunicadas y la preparación técnica conservan su propio estado. [BCE, ampliación de colateral](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html)
+
+**Formulación.** Conservar la definición y sus puertas de validación. La ampliación jurídica crea la posibilidad de uso y la prueba económica está en la liquidación y en la movilización efectiva de colateral.
+
+**Prueba siguiente.** Comparar DvP, volumen recurrente, coste, fallos y tiempo de liquidación frente al canal convencional. Comprobar si la liquidez es nueva o se desplaza entre infraestructuras.
 
 ## Contraste factual W48
 

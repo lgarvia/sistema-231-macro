@@ -2,18 +2,18 @@
 presion: "🟠 ELEVADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-28T18:47:15+01:00"
-ultima_revision: "2026-11-28"
+corte_factual: "2026-12-05T22:17:52+01:00"
+ultima_revision: "2026-12-05"
 triggers_activos: 0
 triggers_parciales: 1
-alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
-revision_inventario: "2026-11-28"
-decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
-carga_primaria: 20.32
+alcance_contadores: "Contadores de condiciones W48 conservados como referencia. Las pruebas W49 se detallan en el expediente de investigación."
+revision_inventario: "2026-12-06"
+decision_inventario: "W49: aplicación local de A y B. TASK_486."
+cierre_operativo: "2026-12-06T11:47:49+01:00"
+carga_primaria: 24.20
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 20.32
+carga_primaria_subtotal_conocido: 24.20
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -24,12 +24,20 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+publicacion: "pendiente_W49"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+---
+
+# V03 · Capacidad y continuidad industrial · W49
+
+**Carga primaria 24,20.** NVIDIA / sucesión 6,20 y CoWoS 18,00.
+
+La gobernanza y continuidad de C55 conservan prueba propia. CoWoS sigue la capacidad cualificada, plazos y entregas de empaquetado.
+
 ---
 
 # V03 — Capacidad y continuidad industrial

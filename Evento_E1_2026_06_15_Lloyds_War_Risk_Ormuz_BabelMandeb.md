@@ -44,6 +44,16 @@ fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
 estado_revision_W48: "completa_publicacion_autorizada"
 decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
+revision_w49: "2026-12-05"
+corte_revision_w49: "2026-12-05T22:17:52+01:00"
+---
+
+# Riesgo marítimo · Revisión W49
+
+**E1 · V02 · P4 · peso 4,80 · → (1) · carga 19,20.**
+
+JMIC 119 documenta 136 tránsitos asistidos entre el 29-nov y el 2-dic. Para M-B confirma ataque en Ormuz y clase LNG del Glasgow. La gravedad del daño sigue por comprobar y M-B queda parcial. La prueba de M-A requiere dos cotizaciones de casco comparables o evidencia de retirada o denegación durante 48 horas, según su definición. Prima de casco, seguro de carga, flete y tránsito se registran con sus propios denominadores. [JMIC 119](https://www.ukmto.org/-/media/ukmto/products/update-119-jmic-advisory-note--03-dec-1.pdf?rev=c780f6bf0261497b9cc6bd3f0ee3730c)
+
 ---
 
 # Riesgo marítimo

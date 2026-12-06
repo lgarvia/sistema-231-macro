@@ -9,26 +9,26 @@ candidato_origen: "C55"
 vector: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
 source: "NVIDIA / SEC 8-K Item5.02"
 url: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
-ultima_revision: "2026-11-28"
-corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-12-05"
+corte_factual: "2026-12-05T22:17:52+01:00"
 calibracion: aplicada
-presion_numerica: 1
-peso_estructural: 2.90
-factor_tendencia: 0.8
-tendencia_calibrada: "↓"
-fecha_decision_peso: "2026-11-28"
-decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+presion_numerica: 2
+peso_estructural: 3.10
+factor_tendencia: 1
+tendencia_calibrada: "→"
+fecha_decision_peso: "2026-12-06"
+decision_peso: "Decisión A W49 aprobada por Luis. TASK_486."
+decision_aplicada: "A y B W49 aplicadas localmente. TASK_486."
 revision_semanal_pendiente: false
-revision_inventario: "2026-11-28"
-decision_inventario: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
-aplicacion_B: "2026-11-14T23:44:46+01:00"
-cierre_operativo: "2026-11-28T22:36:13+01:00"
+revision_inventario: "2026-12-06"
+decision_inventario: "Mantener E0 en V03. Decisión B W49. TASK_486."
+aplicacion_B: "2026-12-06T11:47:49+01:00"
+cierre_operativo: "2026-12-06T11:47:49+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Decisión B W48 aprobada por Luis; ajuste."
-carga_primaria: 2.32
+procedencia_P_factor: "W49: reajuste por debilidades de control declaradas y continuidad operativa pendiente de comprobar."
+carga_primaria: 6.20
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — Aprobo el paquete y vamos con la siguiente; B14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
@@ -36,7 +36,7 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — alta C55 B14nov TA
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-publicacion: "autorizada_por_Luis_W48"
+publicacion: "pendiente_W49"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
@@ -44,6 +44,16 @@ procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 si
 estado_revision_W48: "completa_publicacion_autorizada"
 decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 nivel_seguimiento_W48: "residual"
+---
+
+# NVIDIA / sucesión y continuidad operativa · W49
+
+**C55 · E0 · V03 · P2 · peso 3,10 · → (1) · carga 6,20.** W48: 2,32.
+
+Tras el retorno de Huang, el NT 10-Q del 4-dic documenta debilidades materiales en controles internos de información financiera. La compañía sigue revisando determinados envíos y sus efectos de cumplimiento. El peso refleja la persistencia de la remediación. P2 reconoce una incidencia autónoma de gobernanza. El retorno efectivo y los problemas de control dejan la tendencia neutra. Quedan por contrastar el 10-Q, la remediación y la continuidad por producto, cliente, entregas y cobros. [SEC, NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
+
+[[VECTOR_03_Semiconductores_y_soberania_tecnologica|V03]] · [[Evento_E0_2026_CoWoS_Capacity|CoWoS]] · [[Evento_E1_2026_11_05_Ajuste_Valoraciones_IA_y_Transmision_Financiera|Transmisión financiera]]
+
 ---
 
 # NVIDIA / sucesión

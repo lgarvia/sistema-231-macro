@@ -2,18 +2,18 @@
 presion: "🔴 CRÍTICA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-28T18:47:15+01:00"
-ultima_revision: "2026-11-28"
+corte_factual: "2026-12-05T22:17:52+01:00"
+ultima_revision: "2026-12-05"
 triggers_activos: 1
 triggers_parciales: 0
-alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
-revision_inventario: "2026-11-28"
-decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
-carga_primaria: 42.90
+alcance_contadores: "Contadores de condiciones W48 conservados como referencia. Las pruebas W49 se detallan en el expediente de investigación."
+revision_inventario: "2026-12-06"
+decision_inventario: "W49: aplicación local de A y B. TASK_486."
+cierre_operativo: "2026-12-06T11:47:49+01:00"
+carga_primaria: 35.90
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 42.90
+carga_primaria_subtotal_conocido: 35.90
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -25,12 +25,26 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+publicacion: "pendiente_W49"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+---
+
+# V04 · Reglas de acceso y comercio · W49
+
+**Carga primaria 35,90.** Acceso remoto 12,90, Tariff Stack 16,40 y salvaguarda de híbridos 6,60.
+
+## C38 · Registro tecnológico chino
+
+Seguimiento de transferencias sujetas a registro previo bajo el anuncio 48 de MOFCOM y del Ministerio de Ciencia y Tecnología. La consulta terminó el 15-nov. El registro previo rige hasta la aplicación del catálogo revisado. Al corte falta recuperar ese acto y un expediente de aplicación con efecto atribuible.
+
+**Comprobaciones.** Buscar el catálogo definitivo con su fecha efectiva. Registrar por tecnología, expediente y destino la autorización o denegación, sus plazos y efectos sobre el coste o la operación. Un cambio material de perímetro o fricción documentada permite proponer la reapertura de C38.
+
+Historial en [[231_Eventos_Cerrados/Evento_E0_2026_10_16_China_Controles_Exportacion_Tecnologica|C38 archivada]]. C23 sigue el acceso remoto estadounidense. C27 sigue los minerales. [MOFCOM, anuncio 48](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html)
+
 ---
 
 # V04 — Reglas de acceso y comercio

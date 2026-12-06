@@ -2,12 +2,14 @@
 tipo: log_cierres_eventos
 creado: 2026-04-26
 actualizador: Sistema 231 / Front Office
-ultima_actualizacion: "2026-11-08"
+ultima_actualizacion: "2026-12-06"
 ---
 
-
-
 # REGISTRO DE CIERRES DE EVENTOS
+
+## [2026-12-06] Cierre: Registro tecnológico chino / C38
+
+**Tipo:** absorción en observatorio V04 por decisión B W49 (TASK_486). Salida de 7,00 de carga activa. Calibración histórica E0/P2/3,50/→ y nombre original conservados. Vigencia del registro y sensores de reapertura en [[VECTOR_04_Reconfiguracion_del_comercio_global#C38 · Registro tecnológico chino]]. Archivo [[231_Eventos_Cerrados/Evento_E0_2026_10_16_China_Controles_Exportacion_Tecnologica]]. Corte factual W49 5-dic-2026 22:17:52 Madrid.
 
 ## [2026-11-08] Cierre: Midterms EE. UU. / C2
 
