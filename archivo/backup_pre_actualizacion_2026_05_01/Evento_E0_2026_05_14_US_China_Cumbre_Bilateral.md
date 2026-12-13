@@ -68,7 +68,7 @@ Pospuesto — Condicional narrativo
 ### 2. Geoeconomía y herramientas de poder
 
 - **[[50 Archivo/53 Intervenciones en medios/2025_07_02_Geoeconomía - El nuevo campo de batalla del poder global]] (02/07/2025)**: Definición de la geoeconomía como "Realpolitik" de la necesidad material ("llenar la nevera"). Marco: La subordinación de la política exterior a las rutas comerciales, materias primas (tierras raras) y el control de datos.
-- **[[20 Académico/21 Clases/212 IEB/2121 IEB - Entorno Económico/05 IEB - Entorno económico/2026_02_14_Sintesis_Sesiones_08_09_Entorno_Economico]] (14/02/2026)**: Marco pedagógico sobre el choque de hegemonías. Marco: Desacople tecnológico y el "instrumento anticoerción" como respuesta a la fragmentación global.
+- **[[20 Académico/21 Clases/213 IEB/2131 IEB - Entorno Económico/05 IEB - Entorno económico/2026_02_14_Sintesis_Sesiones_08_09_Entorno_Economico]] (14/02/2026)**: Marco pedagógico sobre el choque de hegemonías. Marco: Desacople tecnológico y el "instrumento anticoerción" como respuesta a la fragmentación global.
 
 ### Patrones recurrentes en el análisis geoeconómico
 
