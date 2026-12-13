@@ -2,18 +2,18 @@
 presion: "🟡 MODERADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-11-28T18:47:15+01:00"
-ultima_revision: "2026-11-28"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 triggers_activos: 0
 triggers_parciales: 0
-alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
-revision_inventario: "2026-11-28"
-decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
-carga_primaria: 7.20
+alcance_contadores: "Contadores históricos de condiciones. Contraste W50 en la revisión y las fichas enlazadas."
+revision_inventario: "2026-12-13"
+decision_inventario: "W50: decisiones A y B aprobadas y aplicadas localmente. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
+carga_primaria: 7.00
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 7.20
+carga_primaria_subtotal_conocido: 7.00
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -24,15 +24,32 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+eventos_activos: 1
 ---
 
 # V06 — Interlocución y ejecución soberana
+
+## Revisión W50 · 13-dic-2026
+
+**🟡 Moderada → · carga primaria 7,00 (W49 7,20).**
+
+C1 conserva el seguimiento separado de actos, licencias, canales de incidentes y flujos. El G20 aporta una ventana de interlocución. C60 sigue pendiente de acto y embarque atribuibles, con señal separada de venta declarada. [Exteriores de China](https://www.mfa.gov.cn/mfa_eng/xw/wsrc/202612/t20261211_12077755.html)
+
+| Ficha | Vector | Estado | P | Peso | Tendencia | Factor | Carga |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [[Evento_E0_2026_09_19_Visita_Xi_EEUU\|C1 · EE. UU.–China / ejecución]] | V06 | E0 | 2 | 3,50 | → | 1,00 | 7,00 |
+
+[[ACTUALIZACION_SEMANAL_231_2026_12_13]] · [[Radar_Eventos_2026_11]]
+
+### Historial anterior al corte W50
+
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
 

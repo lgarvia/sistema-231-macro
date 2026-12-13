@@ -1,3 +1,35 @@
+# Mapa de transmisiones · W50
+
+> Cierre W50, corte factual 13-dic-2026 11:48:41 Madrid. Decisiones A y B aplicadas localmente. Publicación pendiente de autorización.
+
+**12 eventos activos · 9 E0 · 3 E1 · 164,12 de carga primaria.** 165,80 (W49) − 2,20 por A − 6,20 por el paso de C34 a observatorio + 3,84 por Grid ↑ + 2,88 por C22 ↑ = **164,12**.
+
+**42 hitos abiertos**, seis observatorios y **94 resoluciones acumuladas**. Se retiraron 11 ventanas vencidas y se añadieron ocho. Horizonte inclusivo hasta el 11-feb-2027.
+
+| Origen → destino | Canal | Prueba que discrimina |
+| --- | --- | --- |
+| V02 → V01 / V03 | Energía y conexión → calendario, caja y entregas | Conexión firme, MW energizados y CAPEX/cobros por proyecto. |
+| V01 → V03 / V02 | Financiación, garantías y control → proyectos y proveedores | Pagos o garantías ejecutadas, refinanciación, reanudaciones y entregas. |
+| V02 → V04 / V06 | Prima y tránsito → coste, ruta y ejecución bilateral | Prima comparable por casco y corredor, tráfico y sustitución verificables. |
+| V04 → V05 | Licencias, aranceles y salvaguarda → oferta, precios y actividad | Cobro y flujos por partida, saldo de cuota y datos de producción o precios. |
+| V05 → V01 | Empleo y productividad → renta y demanda, con transmisión monetaria | Nóminas, horas, salarios, contratación por cohorte y prueba de atribución. |
+| V06 → V04 | Acuerdo bilateral → licencia, acto y flujo | Ejecución documentada por autoridad, expediente o embarque. |
+
+La carga se imputa al vector primario de cada ficha. Los enlaces entre vectores conservan la dirección y los observables de transmisión.
+
+| Vector | Presión y tendencia | Fichas | W49 | W50 | Δ |
+| --- | --- | --- | --- | --- | --- |
+| [[VECTOR_01_Arquitectura_monetaria_global\|Arquitectura monetaria global]] | 🟠 Elevada ↑ | 4 | 48,10 | 49,38 | +1,28 |
+| [[VECTOR_02_Energia_y_nodos_geoeconomicos\|Energía y nodos geoeconómicos]] | 🔴 Crítica ↑ | 3 | 50,40 | 52,84 | +2,44 |
+| [[VECTOR_03_Semiconductores_y_soberania_tecnologica\|Semiconductores y soberanía tecnológica]] | 🟠 Elevada → | 2 | 24,20 | 25,40 | +1,20 |
+| [[VECTOR_04_Reconfiguracion_del_comercio_global\|Reconfiguración del comercio global]] | 🔴 Crítica → | 2 | 35,90 | 29,50 | -6,40 |
+| [[VECTOR_05_Transformacion_industrial_y_demografia\|Transformación industrial y demografía]] | 🟡 Moderada → | 0 | 0,00 | 0,00 | +0,00 |
+| [[VECTOR_06_Orden_geopolitico_y_esferas_de_influencia\|Orden geopolítico y esferas de influencia]] | 🟡 Moderada → | 1 | 7,20 | 7,00 | -0,20 |
+
+[Informe W50](ACTUALIZACION_SEMANAL_231_2026_12_13.md) · [Inventario y vectores](VECTOR_00_Indice.md) · [Tesis](TESIS_00_Indice.md) · [Radar](Radar_Eventos_2026_11.md)
+
+## Historial hasta W49
+
 # Mapa de transmisiones · W49
 
 > Aplicación local de A y B. Corte factual 5-dic-2026 22:17:52 Madrid. TASK_486. Tesis ratificadas. Radar W49: 45 abiertos, seis observatorios y 83 resoluciones. [[ACTUALIZACION_SEMANAL_231_2026_12_06|Precierre W49]].

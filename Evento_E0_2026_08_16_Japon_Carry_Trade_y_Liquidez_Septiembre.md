@@ -7,47 +7,62 @@ vector: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 moc: "[[MOC_Politica_Monetaria]]"
 tags: [liquidez, japon, jgb, carry-trade, treasuries, repo, srf, tga, banca-central]
 tipo: evento
-ultima_revision: "2026-11-28"
-corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-12-13"
+corte_factual: "2026-12-13T11:48:41+01:00"
 aliases: [Evento_E0_2026_08_16_Japon_Carry_Trade_y_Liquidez_Septiembre, Evento_E0_Japon_Carry_Trade_y_Liquidez_Septiembre]
 estado: E0
 calibracion: aplicada
 presion_numerica: 3
-peso_estructural: 4.60
-fecha_decision_peso: "2026-11-28"
-decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-factor_tendencia: 1
+peso_estructural: 4.30
+fecha_decision_peso: "2026-12-13"
+decision_peso: "Decisión A W50 aprobada por Luis Garvía."
+factor_tendencia: 1.00
 tendencia_calibrada: "→"
 revision_semanal_pendiente: false
-decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
+decision_aplicada: "Decisiones A y B W50 aprobadas por Luis Garvía. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+aplicacion_pesos: "2026-12-13T13:56:09+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-28"
-decision_calibracion_B: "Luis — paquete recomendado B14nov; E0/P3/peso4.6/→/V01"
-aplicacion_B: "2026-11-14T23:44:46+01:00"
+revision_inventario: "2026-12-13"
+decision_calibracion_B: "W50: E0/P3/4,30/→/V01."
+aplicacion_B: "2026-12-13T13:56:09+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
-carga_primaria: 13.80
+procedencia_P_factor: "Decisión B W50 aprobada por Luis."
+carga_primaria: 12.90
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+alcance_metadatos_previos: "Los campos semanales históricos conservan su corte. La calibración vigente corresponde a W50."
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 procedencia_P_factor_W47: "Selección B W46, Luis14nov TASK325; revisados W47 sin propuesta de cambio"
 estado_revision_W48: "completa_publicacion_autorizada"
 decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
+estado_revision_W50: A_B_aplicadas_localmente
+aplicacion_pesos_W50: "2026-12-13T13:56:09+01:00"
 ---
 
 # Japón / liquidez
+
+## Revisión W50 · 13-dic-2026
+
+**E0/P3 · peso 4,30 · tendencia → · factor 1,00 · V01 · carga 12,90.** Carga W49 13,80.
+
+El MOF publicó ventas netas agregadas de deuda exterior larga en noviembre y en la semana del 29-nov al 5-dic. La Fed elevó 25 pb su rango al 4,00–4,25 %.
+
+**Prueba siguiente.** Completar secuencia institucional de dos meses para J-A y contrastar diferencial cubierto y BoJ 17–18-dic.
+
+[MOF](https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/) · [Fed](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+
+### Historial anterior al corte W50
+
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
 

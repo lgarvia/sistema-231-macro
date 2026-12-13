@@ -2,18 +2,18 @@
 presion: "🟠 ELEVADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-12-05T22:17:52+01:00"
-ultima_revision: "2026-12-05"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 triggers_activos: 0
 triggers_parciales: 1
-alcance_contadores: "Contadores de condiciones W48 conservados como referencia. Las pruebas W49 se detallan en el expediente de investigación."
-revision_inventario: "2026-12-06"
-decision_inventario: "W49: aplicación local de A y B. TASK_486."
-cierre_operativo: "2026-12-06T11:47:49+01:00"
-carga_primaria: 24.20
+alcance_contadores: "Contadores históricos de condiciones. Contraste W50 en la revisión y las fichas enlazadas."
+revision_inventario: "2026-12-13"
+decision_inventario: "W50: decisiones A y B aprobadas y aplicadas localmente. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
+carga_primaria: 25.40
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 24.20
+carga_primaria_subtotal_conocido: 25.40
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -24,15 +24,33 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+eventos_activos: 2
 ---
 
 # V03 · Capacidad y continuidad industrial · W49
+
+## Revisión W50 · 13-dic-2026
+
+**🟠 Elevada → · carga primaria 25,40 (W49 24,20).**
+
+El avance de ingresos consolidados de TSMC aporta contexto. Capacidad, rendimiento y entregas de empaquetado siguen como pruebas de CoWoS. El 10-Q y el 8-K sostienen el seguimiento independiente de C55 por control y retención ejecutiva. [TSMC](https://pr.tsmc.com/english/news/3361) · [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+| Ficha | Vector | Estado | P | Peso | Tendencia | Factor | Carga |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [[Evento_E0_2026_11_11_NVIDIA_Sucesion_y_Continuidad_Operativa\|C55 · NVIDIA / continuidad]] | V03 | E0 | 2 | 3,30 | → | 1,00 | 6,60 |
+| [[Evento_E0_2026_CoWoS_Capacity\|CoWoS]] | V03 | E0 | 4 | 4,70 | → | 1,00 | 18,80 |
+
+[[ACTUALIZACION_SEMANAL_231_2026_12_13]] · [[Radar_Eventos_2026_11]]
+
+### Historial anterior al corte W50
+
 
 **Carga primaria 24,20.** NVIDIA / sucesión 6,20 y CoWoS 18,00.
 

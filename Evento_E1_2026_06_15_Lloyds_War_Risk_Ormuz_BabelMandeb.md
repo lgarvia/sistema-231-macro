@@ -7,37 +7,37 @@ vector: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
 moc: "[[MOC_Geopolitica]]"
 tags: [logística, fletes, guerra, ormuz, suez]
 tipo: evento
-ultima_revision: "2026-11-28"
-corte_factual: "2026-11-28T18:47:15+01:00"
+ultima_revision: "2026-12-13"
+corte_factual: "2026-12-13T11:48:41+01:00"
 estado: E1
 calibracion: aplicada
 presion_numerica: 4
-peso_estructural: 4.80
-fecha_decision_peso: "2026-11-28"
-decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
+peso_estructural: 4.60
+fecha_decision_peso: "2026-12-13"
+decision_peso: "Decisión A W50 aprobada por Luis Garvía."
 revision_semanal_pendiente: false
-factor_tendencia: 1
+factor_tendencia: 1.00
 tendencia_calibrada: "→"
-decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
+decision_aplicada: "Decisiones A y B W50 aprobadas por Luis Garvía. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
 estado_revision_W46: A_B_aplicadas
-aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+aplicacion_pesos: "2026-12-13T13:56:09+01:00"
 corte_investigacion_W46: "2026-11-14 21:49:38 Europe/Madrid"
-revision_inventario: "2026-11-28"
-decision_calibracion_B: "Luis — paquete recomendado B14nov; E1/P4/peso4.6/→/V02"
-aplicacion_B: "2026-11-14T23:44:46+01:00"
+revision_inventario: "2026-12-13"
+decision_calibracion_B: "W50: E1/P4/4,60/→/V02."
+aplicacion_B: "2026-12-13T13:56:09+01:00"
 decision_inventario_W47: "Luis — mantener las doce fichas; ningún cierre/reclasificación; TASK390"
 estado_revision_W47: "completa_publicacion_autorizada"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
-procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
-carga_primaria: 19.20
+procedencia_P_factor: "Decisión B W50 aprobada por Luis."
+carga_primaria: 18.40
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 decision_aplicada_antes_rectificacion_2026_11_22: "Luis — A R2 y paquete B aprobados14nov TASK325"
 cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:44:46+01:00"
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+alcance_metadatos_previos: "Los campos semanales históricos conservan su corte. La calibración vigente corresponde a W50."
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
@@ -46,9 +46,24 @@ estado_revision_W48: "completa_publicacion_autorizada"
 decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
 revision_w49: "2026-12-05"
 corte_revision_w49: "2026-12-05T22:17:52+01:00"
+estado_revision_W50: A_B_aplicadas_localmente
+aplicacion_pesos_W50: "2026-12-13T13:56:09+01:00"
 ---
 
 # Riesgo marítimo · Revisión W49
+
+## Revisión W50 · 13-dic-2026
+
+**E1/P4 · peso 4,60 · tendencia → · factor 1,00 · V02 · carga 18,40.** Carga W49 19,20.
+
+Marsh documentó 7,5–10 % del casco por tránsito de Ormuz en julio y Amwins 6–10 % a comienzos de octubre. La superación histórica del 1,5 % en Ormuz está documentada. En W50, M-A sigue pendiente de revalidación con dos cotizaciones independientes comparables para el mismo corredor, circular verificable LMA/Lloyd’s o retirada/denegación efectiva durante ≥48 h. JMIC registra dos petroleros alcanzados el 7-dic.
+
+**Prueba siguiente.** Buscar importe, corredor, ventana, denominador y duración precisos. Verificar por separado los disparadores de tráfico, daño crítico y barriles afectados.
+
+[Marsh, vía Platts](https://www.spglobal.com/energy/en/news-research/latest-news/shipping/072226-middle-east-shipping-insurance-costs-rise-on-hormuz-risks-marsh) · [Amwins](https://www.amwins.com/docs/default-source/insights/sotm_2027outlookfinal.pdf#page=57) · [JMIC](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf)
+
+### Historial anterior al corte W50
+
 
 **E1 · V02 · P4 · peso 4,80 · → (1) · carga 19,20.**
 

@@ -4,10 +4,10 @@ id: TESIS_06
 estado: vigente
 soporte: alto
 soporte_alcance: "Alto para dependencia física. Interdependencia financiera concreta con soporte moderado. Cuello marginal y retorno por validar."
-ultima_actualizacion: "2026-12-05"
-corte_factual_actual: "2026-12-05T22:17:52+01:00"
-corte_factual_previo: "2026-11-28T18:47:15+01:00"
-alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
+ultima_actualizacion: "2026-12-13"
+corte_factual_actual: "2026-12-13T11:48:41+01:00"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+alcance_actualizacion: "Contraste factual W50 y actualización de pruebas. Formulación, soporte y estado vigentes."
 vector_dominante: "[[VECTOR_03_Semiconductores_y_soberania_tecnologica]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
 revision_inventario: "2026-11-28"
@@ -21,18 +21,34 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W49_aplicada_localmente"
+estado_revision_tesis: "W50_contraste_factual_local"
 soporte_por_componente: {"dependencia_fisica": "alto", "interdependencia_financiera_concreta": "moderado", "restriccion_marginal": "en_validacion_por_proyecto", "rentabilidad_productividad": "en_validacion_por_operador_y_tarea"}
 estado_revision_W48: "completa_publicacion_autorizada"
 tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
+tarea_revision_W50: TASK_517_ACTUALIZACION_231_W50
 ---
 
 # TESIS_06: IA: capacidad física, financiación y conversión en valor
+
+## Revisión factual W50 · 13-dic-2026
+
+**Alto físico · moderado financiero · vigente.**
+
+ERCOT y Rowan documentan fricción de conexión. CoWoS conserva pruebas por capacidad y rendimiento. Nscale presenta un retraso por financiación y las garantías declaradas de NVIDIA identifican canales contractuales por contraparte.
+
+Las solicitudes de conexión y las garantías máximas tienen efectos sujetos a energización, condiciones y desembolsos. Hay acceso selectivo a financiación.
+
+**Prueba siguiente.** Verificar MW energizados, CAPEX desembolsado, entregas y rendimiento, pagos y garantías activadas por proyecto y cliente.
+
+[ERCOT](https://www.ercot.com/news/release/12102026-ercot-publishes-data) · [TSMC](https://pr.tsmc.com/english/news/3361) · [SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### Historial anterior al corte W50
+
 
 > Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
 

@@ -1,3 +1,32 @@
+# Sistema 231 · seguimiento macro · W50
+
+> Cierre W50, corte factual 13-dic-2026 11:48:41 Madrid. Decisiones A y B aplicadas localmente. Publicación pendiente de autorización.
+
+**12 eventos activos · 9 E0 · 3 E1 · 164,12 de carga primaria.** 165,80 (W49) − 2,20 por A − 6,20 por el paso de C34 a observatorio + 3,84 por Grid ↑ + 2,88 por C22 ↑ = **164,12**.
+
+**42 hitos abiertos**, seis observatorios y **94 resoluciones acumuladas**. Se retiraron 11 ventanas vencidas y se añadieron ocho. Horizonte inclusivo hasta el 11-feb-2027.
+
+**CPD e IA.** Rowan acredita fricción de conexión y Nscale acredita una pausa por financiación. Las 286 instalaciones sin usuario final declarado, 67 % de la encuesta ERCOT, suman el 61 % de los GW solicitados. Grid queda E0/P4 ↑ y C22 E1/P3 ↑. La comprobación siguiente requiere energía firme, caja y cliente por proyecto. [ERCOT, encuesta](https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf) · [Reuters, Nscale](https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/)
+
+**Mercado laboral de EE. UU..** Las nóminas de noviembre bajaron en 6.000, con revisiones conjuntas de −78.000 y paro del 4,0 %. Las solicitudes y los ceses agregados matizan el enfriamiento. Stanford/ADP identifica una señal específica en primeras carreras expuestas. C25 continúa en el observatorio V05. La atribución causal a IA sigue abierta. [BLS](https://www.bls.gov/news.release/archives/empsit_12042026.htm) · [DOL](https://www.dol.gov/ui/data.pdf?release=20261210) · [Stanford](https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf)
+
+**Seguros de guerra.** Ormuz superó históricamente el umbral del 1,5 % del casco. La revalidación formal de M-A para W50 sigue pendiente de cotizaciones independientes comparables, circular verificable o prueba de retirada/denegación por ≥48 h. Los dos petroleros alcanzados el 7-dic sostienen el seguimiento operativo. [Marsh, vía Platts](https://www.spglobal.com/energy/en/news-research/latest-news/shipping/072226-middle-east-shipping-insurance-costs-rise-on-hormuz-risks-marsh) · [Amwins](https://www.amwins.com/docs/default-source/insights/sotm_2027outlookfinal.pdf#page=57) · [JMIC](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf)
+
+**Energía.** Alemania registró un 45,6 % de almacenamiento gasista y flujos de importación estables. El futuro próximo TTF bajó de 80,20 a 74,67 EUR/MWh. En electricidad, los siguientes contrastes son la conexión en ERCOT y los resultados de PJM, con despacho efectivo de unidades bajo órdenes DOE por verificar. [Bundesnetzagentur](https://bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/artikel.html?nn=887140) · [TTF](https://www.investing.com/commodities/ice-dutch-ttf-gas-c1-futures-historical-data) · [PJM](https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/)
+
+| Vector | Presión y tendencia | Fichas | W49 | W50 | Δ |
+| --- | --- | --- | --- | --- | --- |
+| [[VECTOR_01_Arquitectura_monetaria_global\|Arquitectura monetaria global]] | 🟠 Elevada ↑ | 4 | 48,10 | 49,38 | +1,28 |
+| [[VECTOR_02_Energia_y_nodos_geoeconomicos\|Energía y nodos geoeconómicos]] | 🔴 Crítica ↑ | 3 | 50,40 | 52,84 | +2,44 |
+| [[VECTOR_03_Semiconductores_y_soberania_tecnologica\|Semiconductores y soberanía tecnológica]] | 🟠 Elevada → | 2 | 24,20 | 25,40 | +1,20 |
+| [[VECTOR_04_Reconfiguracion_del_comercio_global\|Reconfiguración del comercio global]] | 🔴 Crítica → | 2 | 35,90 | 29,50 | -6,40 |
+| [[VECTOR_05_Transformacion_industrial_y_demografia\|Transformación industrial y demografía]] | 🟡 Moderada → | 0 | 0,00 | 0,00 | +0,00 |
+| [[VECTOR_06_Orden_geopolitico_y_esferas_de_influencia\|Orden geopolítico y esferas de influencia]] | 🟡 Moderada → | 1 | 7,20 | 7,00 | -0,20 |
+
+[Informe W50](ACTUALIZACION_SEMANAL_231_2026_12_13.md) · [Inventario y vectores](VECTOR_00_Indice.md) · [Tesis](TESIS_00_Indice.md) · [Radar](Radar_Eventos_2026_11.md)
+
+## Historial hasta W49
+
 # Sistema 231 · seguimiento macro · W49
 
 > Aplicación local de A y B. Corte factual 5-dic-2026 22:17:52 Madrid. TASK_486. Tesis ratificadas. Radar W49: 45 abiertos, seis observatorios y 83 resoluciones. [[ACTUALIZACION_SEMANAL_231_2026_12_06|Precierre W49]].

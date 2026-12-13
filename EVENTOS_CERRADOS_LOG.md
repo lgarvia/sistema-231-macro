@@ -2,10 +2,15 @@
 tipo: log_cierres_eventos
 creado: 2026-04-26
 actualizador: Sistema 231 / Front Office
-ultima_actualizacion: "2026-12-06"
+ultima_actualizacion: "2026-12-13"
 ---
 
 # REGISTRO DE CIERRES DE EVENTOS
+
+## [2026-12-13] C34 · Salvaguarda europea de híbridos
+
+Paso al observatorio V04 autorizado por Luis (B W50, TASK_517). Peso A **3,10**, calibración de salida **E0/P2/→/1,00**, carga previa **6,20**, carga activa **0,00**. Vigencia, saldos y prueba de reapertura en [[VECTOR_04_Reconfiguracion_del_comercio_global#C34 · Salvaguarda europea de híbridos]]. Ficha histórica [[231_Eventos_Cerrados/Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos]]. Corte del 13-dic a las 11:48:41 Madrid.
+
 
 ## [2026-12-06] Cierre: Registro tecnológico chino / C38
 

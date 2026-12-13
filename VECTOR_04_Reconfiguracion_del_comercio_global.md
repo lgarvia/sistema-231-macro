@@ -2,18 +2,18 @@
 presion: "🔴 CRÍTICA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-12-05T22:17:52+01:00"
-ultima_revision: "2026-12-05"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 triggers_activos: 1
 triggers_parciales: 0
-alcance_contadores: "Contadores de condiciones W48 conservados como referencia. Las pruebas W49 se detallan en el expediente de investigación."
-revision_inventario: "2026-12-06"
-decision_inventario: "W49: aplicación local de A y B. TASK_486."
-cierre_operativo: "2026-12-06T11:47:49+01:00"
-carga_primaria: 35.90
+alcance_contadores: "Contadores históricos de condiciones. Contraste W50 en la revisión y las fichas enlazadas."
+revision_inventario: "2026-12-13"
+decision_inventario: "W50: decisiones A y B aprobadas y aplicadas localmente. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
+carga_primaria: 29.50
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 35.90
+carga_primaria_subtotal_conocido: 29.50
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -25,15 +25,39 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+eventos_activos: 2
 ---
 
 # V04 · Reglas de acceso y comercio · W49
+
+## Revisión W50 · 13-dic-2026
+
+**🔴 Crítica → · carga primaria 29,50 (W49 35,90).**
+
+Tariff Stack y C23 conservan pruebas de cobro/flujo por partida y de licencias de acceso remoto. C38 continúa en su observatorio propio, con expediente separado por catálogo y licencias.
+
+### C34 · Salvaguarda europea de híbridos
+
+Observatorio de origen, número de orden, saldo, solicitudes pendientes y declaraciones. Saldos del 11-dic sobre contingente inicial: China 85.231/86.301, Japón 70.510/76.900, Corea del Sur 26.399/30.566, Serbia 7.567/8.709 y otros 370/370. Las primeras cuatro órdenes registraron importación 9-dic y asignación 11-dic. Para Japón se conserva fin operativo 26-feb y fecha jurídica 28-feb. Reabrir con agotamiento, restricción efectiva relevante, reasignación o efecto atribuible en precios o producción.
+
+[[231_Eventos_Cerrados/Evento_E0_2026_11_24_UE_Salvaguarda_Hibridos]] · [DOUE](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81826) · [China](https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Code=090254&Lang=en&StartDate=2026-12-01) · [Japón](https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Code=090255&Lang=en&StartDate=2026-12-01) · [Corea del Sur](https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Code=090258&Lang=en&StartDate=2026-12-01) · [Serbia](https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Code=090261&Lang=en&StartDate=2026-12-01) · [Otros](https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Code=090290&Lang=en&StartDate=2026-12-01)
+
+| Ficha | Vector | Estado | P | Peso | Tendencia | Factor | Carga |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [[Evento_E0_2026_11_19_US_Acceso_Remoto_Computo_Avanzado\|C23 · Acceso remoto a cómputo]] | V04 | E0 | 3 | 4,10 | → | 1,00 | 12,30 |
+| [[Evento_E1_2026_07_24_US_Tariff_Stack\|Tariff Stack]] | V04 | E1 | 4 | 4,30 | → | 1,00 | 17,20 |
+
+[[ACTUALIZACION_SEMANAL_231_2026_12_13]] · [[Radar_Eventos_2026_11]]
+
+### Historial anterior al corte W50
+
 
 **Carga primaria 35,90.** Acceso remoto 12,90, Tariff Stack 16,40 y salvaguarda de híbridos 6,60.
 

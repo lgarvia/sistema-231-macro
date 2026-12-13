@@ -2,18 +2,18 @@
 presion: "🔴 CRÍTICA"
 tendencia: "↑ Acelerando"
 tipo: vector
-corte_factual: "2026-11-28T18:47:15+01:00"
-ultima_revision: "2026-11-28"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 triggers_activos: 1
 triggers_parciales: 1
-alcance_contadores: "W48: condiciones propias. Activos jurídicos; implementación y efectos en cláusulas separadas."
-revision_inventario: "2026-11-28"
-decision_inventario: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-cierre_operativo: "2026-11-28T22:36:13+01:00"
-carga_primaria: 50.40
+alcance_contadores: "Contadores históricos de condiciones. Contraste W50 en la revisión y las fichas enlazadas."
+revision_inventario: "2026-12-13"
+decision_inventario: "W50: decisiones A y B aprobadas y aplicadas localmente. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
+carga_primaria: 52.84
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
-carga_primaria_subtotal_conocido: 50.40
+carga_primaria_subtotal_conocido: 52.84
 eventos_calibracion_pendiente: 0
 decision_inventario_W47: "Luis22nov TASK390; C23E0/V04 y C60 observatorio; ninguna baja"
 estado_revision_W47: "completa_publicacion_autorizada"
@@ -24,15 +24,34 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+eventos_activos: 3
 ---
 
 # V02 — Electricidad, gas y corredores
+
+## Revisión W50 · 13-dic-2026
+
+**🔴 Crítica ↑ · carga primaria 52,84 (W49 50,40).**
+
+Grid ↑ por ERCOT y Rowan. Las solicitudes indican exposición a la red. Contrastar MW energizados, despacho real y cortes con sus condiciones operativas. La orden de Centralia mantiene disponibilidad del 12-dic al 11-mar. El gas alemán cuenta con colchón del 45,6 % e importaciones estables en la semana publicada. Ormuz sostiene riesgo operativo y queda pendiente la revalidación M-A en W50. [PJM](https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/) · [DOE](https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54) · [JMIC](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf)
+
+| Ficha | Vector | Estado | P | Peso | Tendencia | Factor | Carga |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [[Evento_E0_2026_07_08_Grid_Stress_IA\|Grid IA]] | V02 | E0 | 4 | 4,80 | ↑ | 1,20 | 23,04 |
+| [[Evento_E0_2026_09_26_Gas_Europeo_Invierno\|Gas europeo / invierno]] | V02 | E0 | 3 | 3,80 | → | 1,00 | 11,40 |
+| [[Evento_E1_2026_06_15_Lloyds_War_Risk_Ormuz_BabelMandeb\|Ormuz y Bab el-Mandeb]] | V02 | E1 | 4 | 4,60 | → | 1,00 | 18,40 |
+
+[[ACTUALIZACION_SEMANAL_231_2026_12_13]] · [[Radar_Eventos_2026_11]]
+
+### Historial anterior al corte W50
+
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
 

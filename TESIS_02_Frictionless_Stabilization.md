@@ -3,10 +3,10 @@ tipo: tesis_estructural
 id: TESIS_02
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-12-05"
-corte_factual_actual: "2026-12-05T22:17:52+01:00"
-corte_factual_previo: "2026-11-28T18:47:15+01:00"
-alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
+ultima_actualizacion: "2026-12-13"
+corte_factual_actual: "2026-12-13T11:48:41+01:00"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+alcance_actualizacion: "Contraste factual W50 y actualización de pruebas. Formulación, soporte y estado vigentes."
 vector_dominante: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
 soporte_alcance: "Coerción selectiva documentada. Estabilización material por sector y coordinación de mercados en validación."
@@ -21,17 +21,33 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W49_aplicada_localmente"
+estado_revision_tesis: "W50_contraste_factual_local"
 estado_revision_W48: "completa_publicacion_autorizada"
 tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
+tarea_revision_W50: TASK_517_ACTUALIZACION_231_W50
 ---
 
 # TESIS_02: Coerción modular y estabilización táctica
+
+## Revisión factual W50 · 13-dic-2026
+
+**Moderado-alto · vigente.**
+
+Hay instrumentos selectivos en vigor, con el régimen estadounidense de cómputo remoto y contingentes europeos C34 con asignaciones.
+
+Las cuotas analizadas permanecen holgadas. El informe de comercio agregado deja pendiente la transmisión por producto y cliente.
+
+**Prueba siguiente.** Medir licencias, cobro neto, precios, producción y flujos por partida cubierta, con dos periodos sectoriales comparables.
+
+[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm) · [DOUE](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81826) · [BEA](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026)
+
+### Historial anterior al corte W50
+
 
 > Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
 

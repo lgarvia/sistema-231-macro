@@ -3,10 +3,10 @@ tipo: tesis_estructural
 id: TESIS_04
 estado: vigente
 soporte: moderado_alto
-ultima_actualizacion: "2026-12-05"
-corte_factual_actual: "2026-12-05T22:17:52+01:00"
-corte_factual_previo: "2026-11-28T18:47:15+01:00"
-alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
+ultima_actualizacion: "2026-12-13"
+corte_factual_actual: "2026-12-13T11:48:41+01:00"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+alcance_actualizacion: "Contraste factual W50 y actualización de pruebas. Formulación, soporte y estado vigentes."
 vector_dominante: "[[VECTOR_02_Energia_y_nodos_geoeconomicos]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
 soporte_alcance: "Vulnerabilidad y coste de continuidad. Reasignación de flujos persistente en validación."
@@ -21,17 +21,33 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W49_aplicada_localmente"
+estado_revision_tesis: "W50_contraste_factual_local"
 estado_revision_W48: "completa_publicacion_autorizada"
 tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
+tarea_revision_W50: TASK_517_ACTUALIZACION_231_W50
 ---
 
 # TESIS_04: Multipolaridad logística
+
+## Revisión factual W50 · 13-dic-2026
+
+**Moderado-alto · vigente.**
+
+Los incidentes en Ormuz y las primas históricas elevadas refuerzan la evidencia de vulnerabilidad logística y coste de continuidad.
+
+M-A de W50 sigue pendiente y las cifras mundiales de oferta tienen alcance diferente al de barriles afectados por corredor. La reasignación persistente exige series y rutas comparables.
+
+**Prueba siguiente.** Verificar primas por corredor, tránsito, barriles, duración, sustitución y capacidad efectiva.
+
+[JMIC](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf) · [AIE](https://www.iea.org/reports/oil-market-report-december-2026)
+
+### Historial anterior al corte W50
+
 
 > Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
 

@@ -1,3 +1,28 @@
+# Salud del sistema · W50
+
+> Cierre W50, corte factual 13-dic-2026 11:48:41 Madrid. Decisiones A y B aplicadas localmente. Publicación pendiente de autorización.
+
+**12 eventos activos · 9 E0 · 3 E1 · 164,12 de carga primaria.** 165,80 (W49) − 2,20 por A − 6,20 por el paso de C34 a observatorio + 3,84 por Grid ↑ + 2,88 por C22 ↑ = **164,12**.
+
+**42 hitos abiertos**, seis observatorios y **94 resoluciones acumuladas**. Se retiraron 11 ventanas vencidas y se añadieron ocho. Horizonte inclusivo hasta el 11-feb-2027.
+
+## Conciliación operativa
+
+| Vector | Presión y tendencia | Fichas | W49 | W50 | Δ |
+| --- | --- | --- | --- | --- | --- |
+| [[VECTOR_01_Arquitectura_monetaria_global\|Arquitectura monetaria global]] | 🟠 Elevada ↑ | 4 | 48,10 | 49,38 | +1,28 |
+| [[VECTOR_02_Energia_y_nodos_geoeconomicos\|Energía y nodos geoeconómicos]] | 🔴 Crítica ↑ | 3 | 50,40 | 52,84 | +2,44 |
+| [[VECTOR_03_Semiconductores_y_soberania_tecnologica\|Semiconductores y soberanía tecnológica]] | 🟠 Elevada → | 2 | 24,20 | 25,40 | +1,20 |
+| [[VECTOR_04_Reconfiguracion_del_comercio_global\|Reconfiguración del comercio global]] | 🔴 Crítica → | 2 | 35,90 | 29,50 | -6,40 |
+| [[VECTOR_05_Transformacion_industrial_y_demografia\|Transformación industrial y demografía]] | 🟡 Moderada → | 0 | 0,00 | 0,00 | +0,00 |
+| [[VECTOR_06_Orden_geopolitico_y_esferas_de_influencia\|Orden geopolítico y esferas de influencia]] | 🟡 Moderada → | 1 | 7,20 | 7,00 | -0,20 |
+
+Los doce expedientes activos tienen calibración completa. C34 conserva peso A y carga previa en el archivo. El radar conserva tres resoluciones con resultado sin verificar: entrega de Eddystone, cierre efectivo de OISP y resultados primarios de las reaperturas del Tesoro estadounidense.
+
+[Informe W50](ACTUALIZACION_SEMANAL_231_2026_12_13.md) · [Inventario y vectores](VECTOR_00_Indice.md) · [Tesis](TESIS_00_Indice.md) · [Radar](Radar_Eventos_2026_11.md)
+
+## Historial hasta W49
+
 # Salud del sistema · W49
 
 > Aplicación local de A y B. Corte factual 5-dic-2026 22:17:52 Madrid. TASK_486. Tesis ratificadas. Radar W49: 45 abiertos, seis observatorios y 83 resoluciones. [[ACTUALIZACION_SEMANAL_231_2026_12_06|Precierre W49]].

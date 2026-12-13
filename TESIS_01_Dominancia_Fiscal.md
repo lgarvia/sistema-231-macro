@@ -3,10 +3,10 @@ tipo: tesis_estructural
 id: TESIS_01
 estado: vigente
 soporte: moderado
-ultima_actualizacion: "2026-12-05"
-corte_factual_actual: "2026-12-05T22:17:52+01:00"
-corte_factual_previo: "2026-11-28T18:47:15+01:00"
-alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
+ultima_actualizacion: "2026-12-13"
+corte_factual_actual: "2026-12-13T11:48:41+01:00"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+alcance_actualizacion: "Contraste factual W50 y actualización de pruebas. Formulación, soporte y estado vigentes."
 vector_dominante: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
 soporte_alcance: "Restricción fiscal y ejecución presupuestaria. Dominancia monetaria condicionada a una reacción atribuible."
@@ -21,17 +21,33 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W49_aplicada_localmente"
+estado_revision_tesis: "W50_contraste_factual_local"
 estado_revision_W48: "completa_publicacion_autorizada"
 tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
+tarea_revision_W50: TASK_517_ACTUALIZACION_231_W50
 ---
 
 # TESIS_01: Restricción fiscal y dominancia monetaria condicional
+
+## Revisión factual W50 · 13-dic-2026
+
+**Moderado · vigente.**
+
+El FOMC elevó el rango al 4,00–4,25 %. España aporta un cambio concreto de calendario del marco financiero plurianual en el Consejo Europeo.
+
+Mercado de reserva y liquidez, absorción de duración y coste fiscal identifican canales distintos. La reacción monetaria atribuible a restricción fiscal sigue en comprobación.
+
+**Prueba siguiente.** Contrastar programación fiscal, investidura, coste neto y desembolso, junto con reacción monetaria atribuible y duración absorbida.
+
+[Fed](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Consejo Europeo](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/)
+
+### Historial anterior al corte W50
+
 
 > Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
 

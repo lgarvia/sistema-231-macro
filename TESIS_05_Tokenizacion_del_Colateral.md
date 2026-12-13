@@ -3,10 +3,10 @@ tipo: tesis_estructural
 id: TESIS_05
 estado: en_validacion
 soporte: moderado
-ultima_actualizacion: "2026-12-05"
-corte_factual_actual: "2026-12-05T22:17:52+01:00"
-corte_factual_previo: "2026-11-28T18:47:15+01:00"
-alcance_actualizacion: "Formulación, contraste y prueba operativa revisados W48."
+ultima_actualizacion: "2026-12-13"
+corte_factual_actual: "2026-12-13T11:48:41+01:00"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+alcance_actualizacion: "Contraste factual W50 y actualización de pruebas. Formulación, soporte y estado vigentes."
 vector_dominante: "[[VECTOR_01_Arquitectura_monetaria_global]]"
 revision_interpretativa: "W48 aprobada por Luis Garvía."
 soporte_alcance: "Elegibilidad DLT decidida y condicionada. Uso recurrente, ahorro y demanda neta en validación."
@@ -21,17 +21,33 @@ cierre_operativo_antes_rectificacion_2026_11_22: "2026-11-14T23:49:26+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B aprobadas14nov; altaC55/JapónP3 TASK325"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos *_antes_rectificacion_2026_11_22 conservan el valor anterior; los campos sin sufijo y *_W47 describen el cierre actual. Las decisiones históricas mantienen fecha propia."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion_W48: "2026-11-28T22:45:27+01:00"
 revision_interpretativa_previa: "2026-10-17; seis revisiones aprobadas por Luis, TASK_226"
 decision_revision_tesis: "Aprobada por Luis Garvía para W48."
 aplicacion_revision_tesis: "2026-11-28T22:45:27+01:00"
-estado_revision_tesis: "W49_aplicada_localmente"
+estado_revision_tesis: "W50_contraste_factual_local"
 estado_revision_W48: "completa_publicacion_autorizada"
 tarea_revision_W49: TASK_486_ACTUALIZACION_231_W49
+tarea_revision_W50: TASK_517_ACTUALIZACION_231_W50
 ---
 
 # TESIS_05: Tokenización, liquidación y movilidad del colateral
+
+## Revisión factual W50 · 13-dic-2026
+
+**Moderado · en validación.**
+
+C58 sigue los pasos institucionales de elegibilidad DLT y distingue el proceso de euro digital.
+
+La elegibilidad acredita condiciones institucionales. Se requieren datos de movilización recurrente, ahorro de costes y demanda neta.
+
+**Prueba siguiente.** Medir importe recurrente, profundidad, liquidación, costes y efecto sobre la demanda de colateral en condiciones comparables.
+
+[[VECTOR_01_Arquitectura_monetaria_global]]
+
+### Historial anterior al corte W50
+
 
 > Revisión W48 aprobada por Luis Garvía. Corte factual 2026-11-28T18:47:15+01:00. TASK_433_ACTUALIZACION_231_W48.
 

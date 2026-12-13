@@ -5,44 +5,59 @@ fecha: "2026-11-19"
 source: "BIS / Federal Register IFR2026-23529"
 url: "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
 vector: "[[VECTOR_04_Reconfiguracion_del_comercio_global]]"
-estado: "E0"
+estado: E0
 estado_seguimiento: "en_observacion"
 candidato_origen: "C23"
-corte_factual: "2026-11-28T18:47:15+01:00"
-ultima_revision: "2026-11-28"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 calibracion: aplicada
 presion_numerica: 3
-peso_estructural: 4.30
+peso_estructural: 4.10
 tendencia_calibrada: "→"
-factor_tendencia: 1
-carga_primaria: 12.90
+factor_tendencia: 1.00
+carga_primaria: 12.30
 decision_inventario: "Luis — Perfecto. Adelante con todo; alta C23 E0/V04 autorizada22nov TASK390"
 decision_calibracion: "Luis — Si; P3/peso4,30/→factor1/E0/V04; propuesta explícita22nov TASK390"
 revision_semanal_pendiente: false
 aplicacion_inventario: "2026-11-22T00:33:37+01:00"
 cierre_operativo_W47: "2026-11-22T00:41:56+01:00"
 estado_revision_W47: "completa_publicacion_autorizada"
-decision_peso: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-fecha_decision_peso: "2026-11-28"
+decision_peso: "Decisión A W50 aprobada por Luis Garvía."
+fecha_decision_peso: "2026-12-13"
 fecha_decision_calibracion: "2026-11-22"
 aplicacion_calibracion: "2026-11-22T00:41:56+01:00"
 decision_inventario_antes_rectificacion_2026_11_22: "Luis — Perfecto. Adelante con todo; alta C23 E0/V04 autorizada22nov TASK390"
-cierre_operativo: "2026-11-28T22:36:13+01:00"
+cierre_operativo: "2026-12-13T13:56:09+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
-alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "autorizada_por_Luis_W48"
+alcance_metadatos_previos: "Los campos semanales históricos conservan su corte. La calibración vigente corresponde a W50."
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
-decision_aplicada: "Luis aprobó A revisada y el paquete B. Aplicación local en fase 5."
-revision_inventario: "2026-11-28"
-aplicacion_pesos: "2026-11-28T20:37:29+01:00"
+decision_aplicada: "Decisiones A y B W50 aprobadas por Luis Garvía. TASK_517."
+revision_inventario: "2026-12-13"
+aplicacion_pesos: "2026-12-13T13:56:09+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
 decision_inventario_W48: "Continuidad de ficha y clase. Paquete B aprobado por Luis."
-procedencia_P_factor: "Decisión B W48 aprobada por Luis; continuidad."
+procedencia_P_factor: "Decisión B W50 aprobada por Luis."
+estado_revision_W50: A_B_aplicadas_localmente
+aplicacion_pesos_W50: "2026-12-13T13:56:09+01:00"
 ---
 
 # Acceso remoto a cómputo avanzado
+
+## Revisión W50 · 13-dic-2026
+
+**E0/P3 · peso 4,10 · tendencia → · factor 1,00 · V04 · carga 12,30.** Carga W49 12,90.
+
+Sigue vigente el instrumento sobre acceso remoto a cómputo avanzado. Actividad bilateral y registro tecnológico chino conservan sus propios expedientes.
+
+**Prueba siguiente.** Buscar casos de licencia con efecto sobre plazo, coste o servicio. Revisar los comentarios del 19-ene.
+
+[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)
+
+### Historial anterior al corte W50
+
 
 > Precierre W48 · fecha nominal 29-nov-2026 · corte factual 2026-11-28T18:47:15+01:00 · cierre técnico local 2026-11-28T22:36:13+01:00 · TASK_433_ACTUALIZACION_231_W48.
 

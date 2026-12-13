@@ -2,14 +2,14 @@
 presion: "🟡 MODERADA"
 tendencia: "→ Estable"
 tipo: vector
-corte_factual: "2026-12-05T22:17:52+01:00"
-ultima_revision: "2026-12-05"
+corte_factual: "2026-12-13T11:48:41+01:00"
+ultima_revision: "2026-12-13"
 triggers_activos: 0
 triggers_parciales: 0
-alcance_contadores: "Contadores de condiciones W48 conservados como referencia. Las pruebas W49 se detallan en el expediente de investigación."
-revision_inventario: "2026-12-06"
-decision_inventario: "W49: aplicación local de A y B. TASK_486."
-cierre_operativo: "2026-12-06T11:47:49+01:00"
+alcance_contadores: "Contadores históricos de condiciones. Contraste W50 en la revisión y las fichas enlazadas."
+revision_inventario: "2026-12-13"
+decision_inventario: "W50: decisiones A y B aprobadas y aplicadas localmente. TASK_517."
+cierre_operativo: "2026-12-13T13:56:09+01:00"
 carga_primaria: 0.00
 estado_revision_W46: A_B_aplicadas_revision_local
 aplicacion_pesos: "2026-11-28T20:37:29+01:00"
@@ -24,15 +24,32 @@ decision_inventario_antes_rectificacion_2026_11_22: "Luis — A/B W46 aprobadas1
 aplicacion_pesos_antes_rectificacion_2026_11_22: "2026-11-14T23:13:22+01:00"
 rectificacion_documental_W47: "2026-11-22T00:52:17+01:00"
 alcance_metadatos_previos: "Los campos con sufijo semanal conservan su corte; los operativos actuales corresponden a W48."
-publicacion: "pendiente_W49"
+publicacion: "pendiente_W50"
 fecha_autorizacion_publicacion: "2026-11-28T22:45:27+01:00"
 aplicacion_pesos_W47: "2026-11-22T00:33:37+01:00"
 publicacion_W47: "autorizada_por_Luis_2026_11_22"
 fecha_autorizacion_publicacion_W47: "2026-11-22T00:58:27+01:00"
 estado_revision_W48: "completa_publicacion_autorizada"
+corte_factual_previo: "2026-12-05T22:17:52+01:00"
+eventos_activos: 0
 ---
 
 # V05 · Actividad, adopción y distribución · W49
+
+## Revisión W50 · 13-dic-2026
+
+**🟡 Moderada → · carga primaria 0,00 (W49 0,00).**
+
+### C25 · Mercado laboral estadounidense
+
+Nóminas de noviembre −6.000, revisiones conjuntas −78.000 y paro del 4,0 %. Contratación JOLTS de octubre al 3,4 % y media de solicitudes iniciales de cuatro semanas de 191.750. Stanford/ADP recoge descensos en el empleo joven en ocupaciones de alta exposición en su muestra. El contraste exige persistencia por edad y ocupación, salarios, horas, contratación y evidencia de adopción efectiva para atribución causal. Vivienda, renta, productividad y actividad industrial siguen como observables V05. [BLS, empleo](https://www.bls.gov/news.release/archives/empsit_12042026.htm) · [DOL, 10-dic](https://www.dol.gov/ui/data.pdf?release=20261210) · [Stanford](https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf)
+
+Observatorio V05. Cero fichas activas y cero carga primaria.
+
+[[ACTUALIZACION_SEMANAL_231_2026_12_13]] · [[Radar_Eventos_2026_11]]
+
+### Historial anterior al corte W50
+
 
 **Carga primaria 0,00.** Se amplía la observación de vivienda como política industrial. Contrastar entregas, visados y licencias por periodo y territorio, capacidad de construcción industrializada y financiación desembolsada. Los índices de precio y ejecuciones del T3 informan sobre el mercado y el crédito con coberturas propias. [INE, IPV](https://www.ine.es/dyngs/Prensa/IPV3T26.htm) · [INE, ejecuciones](https://www.ine.es/dyngs/Prensa/EH3T26.htm)
 

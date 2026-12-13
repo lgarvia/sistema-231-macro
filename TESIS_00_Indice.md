@@ -1,3 +1,24 @@
+# Tesis estructurales · revisión W50
+
+> Cierre W50, corte factual 13-dic-2026 11:48:41 Madrid. Decisiones A y B aplicadas localmente. Publicación pendiente de autorización.
+
+**12 eventos activos · 9 E0 · 3 E1 · 164,12 de carga primaria.** 165,80 (W49) − 2,20 por A − 6,20 por el paso de C34 a observatorio + 3,84 por Grid ↑ + 2,88 por C22 ↑ = **164,12**.
+
+**42 hitos abiertos**, seis observatorios y **94 resoluciones acumuladas**. Se retiraron 11 ventanas vencidas y se añadieron ocho. Horizonte inclusivo hasta el 11-feb-2027.
+
+| Tesis | Soporte y estado | Prueba siguiente |
+| --- | --- | --- |
+| [[TESIS_01_Dominancia_Fiscal]] | Moderado · vigente | Contrastar programación fiscal, investidura, coste neto y desembolso, junto con reacción monetaria atribuible y duración absorbida. |
+| [[TESIS_02_Frictionless_Stabilization]] | Moderado-alto · vigente | Medir licencias, cobro neto, precios, producción y flujos por partida cubierta, con dos periodos sectoriales comparables. |
+| [[TESIS_03_Captura_de_Renta]] | Moderado · vigente | Cruzar horas, salarios, contratación y exposición efectiva con series por edad y ocupación. Para vivienda, seguir rentas, precios, crédito y entregas por cohorte y tenencia. |
+| [[TESIS_04_Multipolaridad_Logistica]] | Moderado-alto · vigente | Verificar primas por corredor, tránsito, barriles, duración, sustitución y capacidad efectiva. |
+| [[TESIS_05_Tokenizacion_del_Colateral]] | Moderado · en validación | Medir importe recurrente, profundidad, liquidación, costes y efecto sobre la demanda de colateral en condiciones comparables. |
+| [[TESIS_06_IA_como_silicio_y_energia]] | Alto físico · moderado financiero · vigente | Verificar MW energizados, CAPEX desembolsado, entregas y rendimiento, pagos y garantías activadas por proyecto y cliente. |
+
+[Informe W50](ACTUALIZACION_SEMANAL_231_2026_12_13.md) · [Inventario y vectores](VECTOR_00_Indice.md) · [Tesis](TESIS_00_Indice.md) · [Radar](Radar_Eventos_2026_11.md)
+
+## Historial hasta W49
+
 # Tesis estructurales · revisión W49
 
 > Corte 5-dic-2026 22:17:52 Madrid · TASK_486 · revisión aprobada por Luis y aplicada en D:.
